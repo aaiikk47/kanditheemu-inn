@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'TC Volume Sans';
+  src: url('/fonts/tc-volume-1.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TC Volume';
+  src: url('/fonts/tc-volume-2.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --cream: #f7f6ef;
+  --stone: #cac8be;
+  --sage: #9d9a8d;
+  --olive: #6a695c;
+  --olive-dark: #5e5d51;
+  --espresso: #423d2b;
+  --ochre: #c2944f;
+  --sand: #ccb991;
+
+  --font-display: 'TC Volume Sans', 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'TC Volume', 'Cormorant Garamond', Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--stone);
+    color: var(--espresso);
+    font-family: var(--font-serif);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: var(--stone);
+    color: var(--espresso);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Drop cap matching Outbuildings Dorset's "A PLACE TO EXPERIENCE" (42px serif) */
+.editorial-drop-cap::first-letter {
+  float: left;
+  font-family: var(--font-serif);
+  font-size: 42px;
+  line-height: 0.78;
+  padding-right: 0.45rem;
+  padding-top: 0.25rem;
+  font-weight: 400;
+  color: var(--espresso);
+}
+
+/* Sharp architectural edges across all cards, buttons, and photos */
+.sharp-edge {
+  border-radius: 0px;
+}
+
+/* Subtle image hover zoom */
+.photo-zoom {
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.group:hover .photo-zoom {
+  transform: scale(1.035);
+}
+
+/* Hide scrollbars cleanly on horizontal mobile carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,270 @@
+# Business Research Report: Kanditheemu Inn
+
+**Research Date:** November 27, 2026  
+**Subject:** Kanditheemu Inn (Shaviyani Atoll, Maldives)  
+**Purpose:** Evidence-based business research foundation for future web development. (Research only; no PRD, implementation plan, or code.)
+
+---
+
+## 1. Executive Summary
+
+**Kanditheemu Inn** is a small, intimate local-island guesthouse (4 rooms / 8 beds) located on the inhabited island of **Kanditheemu** in **Shaviyani Atoll**, northern Maldives (approximately 195 km north of Malé / Velana International Airport). Officially registered with the Maldives Ministry of Tourism under the sole proprietorship **Crow Investment (SP)** and established around **2024**, the property is also featured on the local destination portal **Visit Kanditheemu** (`visitkanditheemu.com`) as part of a cluster of local accommodations associated with **Hawks Hotels**.
+
+The guesthouse positions itself as a quiet, cozy, affordable-to-mid-range island stay offering air-conditioned Double and Twin rooms (with living room access, free Wi-Fi, free coffee/tea, and complimentary breakfast), on-site dining, laundry service, and island excursions (snorkeling, night fishing, dolphin cruises, diving, watersports, and photo shoots). Publicly observable nightly rates on Booking.com and Bluepillow (checked via Google Maps for December 14–15, 2026, 2 guests) range from **MVR 755 to MVR 831** (roughly **USD 49–54** base, or **USD 55–65+** on third-party aggregators depending on taxes and meal plans).
+
+On **Google Maps**, Kanditheemu Inn holds a **4.9 / 5.0 rating** across **7 reviews** (6 five-star, 1 four-star), with guests praising cleanliness, soundproofed and quiet rooms, warm hospitality, English- and Japanese-speaking staff, varied daily food, and discounted/complimentary watersports and snorkeling access. However, its digital presence is fragmented: it has **no standalone official website**, exhibits **cross-platform inconsistencies** in spelling (*Kanditheemu Inn*, *Kandithmeemu inn*, *Kandithemu Inn*, *Kanditheemuinn*), phone numbers (`939-5777` vs. `9416831`), email addresses (`Crowinvestment777@gmail.com` vs. `kanditheemuinn@gmail.com`), and location metadata (Facebook lists "Male, Maldives" in its intro, while Agoda and some aggregators erroneously map it to Vaikaradhoo in Haa Dhaalu Atoll).
+
+---
+
+## 2. Business Identity and Background
+
+| Attribute | Verified / Observed Details | Source(s) |
+| :--- | :--- | :--- |
+| **Official / Primary Name** | Kanditheemu Inn | Instagram, Facebook, Ministry of Tourism (`tourism.gov.mv`) |
+| **Alternative Spellings Observed** | *Kandithmeemu inn* (Google Maps), *Kandithmeemu in* (Maps owner uploads), *Kandithemu Inn* (Visit Kanditheemu), *Kanditheemuinn* (Booking.com, Agoda, Trip.com, Facebook intro) | Google Maps, Visit Kanditheemu, OTAs |
+| **Registered Operator** | Crow Investment (SP) — Sole Proprietorship | Maldives Ministry of Tourism (`tourism.gov.mv`) |
+| **Business Category** | Guesthouse / Bed & Breakfast / Local Island Accommodation | Google Maps (`Bed & breakfast`), Facebook (`Hotel`), Ministry of Tourism (`Guesthouse`) |
+| **Established / Launch** | 2024 (per circular seal logo: `KANDITHEEMU INN · 2024`; Facebook cover uploaded Jan 5, 2025; earliest IG post Feb 27, 2025) | Instagram logo, Facebook, Google Maps |
+| **Capacity** | 4 rooms / 8 beds | Maldives Ministry of Tourism (`tourism.gov.mv`), Traveloka, IslandRoute |
+| **Location** | Kanditheemu Island, Shaviyani Atoll, Maldives (`CWQ7+VQ7, Kanditheemu`; coordinates `6.4412634, 72.9143222`, ~200m from island center) | Google Maps, Booking.com |
+| **Hospitality Network** | Featured on `visitkanditheemu.com` alongside *Beachwalk Kanditheemu*, *Gardens Kanditheemu*, and *North Edge Inn* under Hawks Hotels | Visit Kanditheemu (`visitkanditheemu.com`) |
+| **Operational Status** | Active (active Instagram posts through Nov 24, 2026; Facebook posts Nov 2026; Google Maps review ~Oct 2026; bookable on Booking.com for Dec 2026) | Instagram, Facebook, Google Maps |
+
+---
+
+## 3. Products and Services
+
+### 3.1 Room Categories & Configurations
+Kanditheemu Inn operates a small 4-room / 8-bed footprint. Based on Google Maps, Booking.com, Facebook cover graphics, and Trip.com:
+- **Twin Bed Room** — Observed on Booking.com via Google Maps at **Rf 755 (MVR)** for Dec 14–15, 2026 (includes Free breakfast & Free Wi-Fi). Photos show two single beds with wooden headboards and folded grey towels.
+- **Double / Queen Bed Room** — Observed on Booking.com via Google Maps at **Rf 831 (MVR)** for Dec 14–15, 2026 (includes Free breakfast & Free Wi-Fi). Listed on Trip.com as "Queen Room".
+- **Shared / Living Room Setup** — Facebook cover graphic (Jan 5, 2025) advertises *"DAILY ROOM FOR RENT / WITH LIVING ROOM / AC ROOMS"*, showing a wooden-floored living room/lounge area and outdoor courtyard.
+
+### 3.2 In-Room & Property Amenities
+- **Confirmed across primary sources (Google Maps, IG, FB, Booking.com):**
+  - Air conditioning (`AC ROOMS`)
+  - Free Wi-Fi
+  - Free coffee and tea (confirmed on FB cover, Nov 2026 IG Reel, and IG coffee maker post)
+  - Complimentary breakfast (American, Asian, or continental options noted on Booking.com/OTAs; "Free breakfast" shown on Google Maps rates)
+  - Private bathrooms (walk-in showers; some OTAs note separate tubs and hairdryers)
+  - Soundproofed, spacious rooms (specifically praised in Google Maps review by Tommaso Conte)
+  - Flat-screen TV, wardrobe, tea/coffee maker
+  - Private balconies / garden or outdoor views (noted on Booking.com and OTAs)
+  - Living room / lounge area & outdoor courtyard / outdoor dining area
+  - Laundry service (advertised in Nov 22, 2026 Instagram Reel)
+  - Multilingual staff: English and Japanese spoken fluently (verified in Google Maps guest review and OTA listings)
+- **Reported on third-party OTAs (unverified on primary social media):**
+  - On-site bar/lounge (note: local inhabited islands in the Maldives prohibit alcohol, so "bar" likely refers to a mocktail/coffee/juice bar), hot tub/jacuzzi, spa treatment options, and basic fitness equipment (treadmills/weight machines). *Requires direct owner confirmation before publishing.*
+
+### 3.3 Dining & Food Services
+- **Breakfast:** Included with room rates on Booking.com ("Free breakfast"); American, Asian, and continental options referenced on OTAs.
+- **On-site Dining / Room Service:** OTAs list an on-site restaurant offering table service, buffet dinner options, and room service.
+- **Guest Feedback on Food:** A detailed Google Maps review noted a *"warm welcome with a refreshing drink"* and praised daily meals: *"The food was amazing, every day we got something different and exquisite."*
+- **Coffee & Tea:** Highlighted repeatedly on Instagram and Facebook as a signature comfort offering (*"Free Coffee & Tea"*, *"A little cup of comfort to start the day"*).
+
+### 3.4 Activities, Excursions & Services
+Advertised in the **Nov 22, 2026 Instagram Reel** (*December School Holiday* promo) and corroborated by Google Maps reviews:
+- **Snorkeling Trips** (one guest noted receiving a free snorkeling trip)
+- **Watersports** (jetski, fun tube — guest noted receiving special discounted pricing on island watersports)
+- **Night Fishing Trip**
+- **Dolphin Cruise**
+- **Diving** (Kanditheemu hosts local operators such as *Kandi Divers*)
+- **Photo Shoot** (collaborations visible on IG with `@riff_.photos`)
+- **Partner Ecosystem:** Instagram tags and collaborations include `@visitkanditheemu`, `@aquatravelsmv`, `@miraash.mv`, `@trevaly.app`, `@line_water_sport`, `@hafseeabdulla`, and `@riff_.photos`.
+
+### 3.5 Pricing & Market Positioning
+- **Observed Live Rates (Google Maps Prices tab for Dec 14–15, 2026, 2 guests):**
+  - Booking.com: **MVR 755** (1 twin bed, Free breakfast + Free Wi-Fi) and **MVR 831** (1 double bed, Free breakfast + Free Wi-Fi).
+  - Bluepillow.com: **MVR 762**.
+- **Aggregator / Historical Ranges:** **USD 55–65+ per night** depending on season, platform, and tax inclusion.
+- **Positioning:** Budget-friendly to affordable mid-range local island guesthouse (classified 2-to-3 star on OTAs), competing on value, quietness, and personalized hospitality.
+
+---
+
+## 4. Target Audience and Customer Needs
+
+Based on Google Maps review tags (`Vacation · Family`, `Friends`, `Kid-friendly`), Instagram promotions (*December School Holiday*), and island offerings:
+- **Families (Local & International):** Multiple Google Maps reviewers traveled with family and highlighted `Quiet` and `Kid-friendly` attributes; Instagram specifically targets December school holidays.
+- **Budget-Conscious & Independent International Tourists:** Travelers seeking an authentic Maldivian local-island experience away from high-priced private resorts.
+- **Small Groups & Friends:** Highlighted in Google Maps trip types (`Friends`).
+- **Special-Interest Travelers:** Surfers (drawn to Kanditheemu's rare beach break), divers/snorkelers, and eco/cultural tourists.
+- **Japanese-Speaking Travelers (Potential Niche):** Both Google Maps reviews and OTA listings note fluent Japanese-speaking staff, an unusual and valuable differentiator on a northern Maldivian local island.
+
+**Key Customer Information Needs:**
+1. Exact island location and how to get there from Malé (domestic flight + speedboat logistics).
+2. Transparent all-in pricing (base rate vs. 17% T-GST, 10% service charge, and USD 6/person/night Green Tax).
+3. Clear room types, occupancy limits, and whether breakfast/living room access is included.
+4. Excursion pricing and booking process (snorkeling, diving, watersports, fishing).
+5. Direct, reliable contact method (single confirmed phone/WhatsApp and email).
+6. Local island rules (bikini beach location, modest dress code, no alcohol).
+
+---
+
+## 5. Google Maps and Review Analysis
+
+**Listing Checked:** November 27, 2026  
+**URL:** `https://maps.app.goo.gl/Q69UwbLmCHqAg6jz6` (resolves to `Kandithmeemu inn`)
+
+- **Overall Rating:** **4.9 / 5.0** across **7 total reviews** (6 five-star, 1 four-star)
+- **Owner Responses:** 0 across all 7 reviews.
+- **Review Breakdown:**
+  1. **Tommaso Conte** (5/5, ~Feb 2026, `Vacation · Family`): Detailed review praising warm welcome drink, spacious/clean/fully soundproofed rooms, fluent English & Japanese staff, special pricing on watersports (snorkeling, jetski, fun tube) + free snorkeling trip, varied daily food (*"every day we got something different and exquisite"*), and proximity to beaches/reefs (*"An Unforgettable Maldivian Escape – A Hidden Gem!"*).
+  2. **Ahmed Yasim** (5/5, ~Oct 2026, `Vacation · Family`, `Great value`): *"Very nice"*.
+  3. **Mohamed Aboobakur** (5/5, ~Jan 2026, `Vacation · Family`, `Quiet`): Rooms 5, Service 5, Location 4.
+  4. **HIM Hussain** (5/5, ~Jan 2026, `Vacation`): Rooms 5, Service 5, Location 5.
+  5. **ahmed ahsan** (5/5, ~2025): Rooms 5, Service 5, Location 5.
+  6. **Mohd Irey** (5/5, ~2025, `Friends`, `Luxury, Great view, Quiet, Kid-friendly`): Rooms 5, Service 5, Location 5.
+  7. **Zidhan Shafeeq** (4/5, ~2025): Rating only, no text.
+
+- **Recurring Themes:** Quietness, cleanliness, soundproofing, family/kid-friendliness, value for money, attentive staff, food variety, and access to watersports/snorkeling.
+- **Complaints / Limitations:** No written complaints exist; sample size is small (7 reviews, mostly rating-only).
+- **Customer & Owner Photography:** 20+ items on Google Maps (`All`, `Rooms`, `Videos`, `Exterior`, `From visitors`, `By owner` — 13 items uploaded Dec 2024 by `Kandithmeemu in`). Shows warm-lit wooden exterior wall and gate, twin/double bedrooms with wooden headboards and folded grey towels, a 0:08 room video, a beach photo, and a visitor photo of the mangrove wooden boardwalk.
+
+---
+
+## 6. Social Media Audit
+
+### 6.1 Instagram (`@kanditheemuinn`)
+- **Display Name / Category:** `Kanditheemu Inn` / Category: `Artist` (misconfigured category).
+- **Metrics (as of Nov 27, 2026):** 38 posts · 404 followers · 487 following.
+- **Bio:** *"Relax your mind and body and soul at the Kanditheemu Inn Guest house & Explore the beauty of Sh. Kanditheemu 📞 9416831 For booking."*
+- **Bio Links:** Facebook page and Threads (`@kanditheemuinn`). No standalone website.
+- **Activity & Content:** ~1–3 posts/month (Feb 2025 – Nov 2026) with multi-month gaps. Mixes real room/coffee/boardwalk photos and drone reels with promotional flyers and `AI content`-labeled reels. Average engagement: 10–45 likes, 0 comments, 1–5 shares/reposts.
+- **Highlights:** 3 Story Highlights (`Highlights`, `Kanditheemu`, `Kandhitheemuinn`).
+
+### 6.2 Facebook (`Kanditheemu Inn`)
+- **URL:** `https://www.facebook.com/571346869384254` (redirects to `people/Kanditheemu-Inn/61571406639988/`).
+- **Category & Metrics:** `Page · Hotel`, `266 followers • 14 following`, `Not yet rated (0 reviews)`, Hours: `Always open`.
+- **Contact Info:** Phone `9395777`, Email `Crowinvestment777@gmail.com`. Links to Instagram (`kanditheemuinn`) and TikTok (`kanditheemu.inn`).
+- **Location Discrepancy:** Intro says `Kanditheemuinn , Male, Maldives`, while posts check in at `Sh. Kanditheemu` and the cover photo states `SH. KANDITHEEMU`.
+- **Access Limitation:** Publicly visible up to ~4 recent posts and 8 photo thumbnails before triggering a non-dismissible login wall; the `About` tab rendered blank behind a login prompt.
+
+### 6.3 Other Platforms
+- **Threads (`@kanditheemuinn`) & TikTok (`kanditheemu.inn`):** Linked from Instagram and Facebook respectively; not indexed with public details in web search.
+- **OTAs & Directories:** Listed on **Booking.com**, **Trip.com**, **Agoda**, **Traveloka**, **Bluepillow**, **Visit Kanditheemu**, **IMPT.mv**, and **Ministry of Tourism**. Booking.com, Trip.com, and Traveloka currently show 0 reviews/ratings.
+
+### 6.4 Cross-Platform Inconsistencies (Critical Findings)
+1. **Business Name Spelling:** 5 variations (*Kanditheemu Inn*, *Kandithmeemu inn*, *Kandithmeemu in*, *Kandithemu Inn*, *Kanditheemuinn*).
+2. **Phone Numbers:** `939-5777` / `9395777` (Google Maps & Facebook) vs. `9416831` (Instagram & Visit Kanditheemu).
+3. **Email Addresses:** `Crowinvestment777@gmail.com` (Facebook) vs. `kanditheemuinn@gmail.com` (Visit Kanditheemu).
+4. **Geographic Location Errors:** Correctly located on Sh. Kanditheemu (`6.4412634, 72.9143222`), but Facebook Intro says `Male, Maldives`, and Agoda/some aggregators erroneously place it in `Vaikaradhoo, Haa Dhaalu Atoll` (near Kulhudhuffushi/Hanimaadhoo).
+5. **Check-in / Check-out Times:** Visit Kanditheemu states Check-in `12:00` / Check-out `14:00`; Booking.com/OTAs state Check-in `15:00` (or `12:00–15:00`) / Check-out `12:00`.
+
+---
+
+## 7. Existing Website and Digital Presence
+
+- **Standalone Website:** **None found** during research (no website URL on Google Maps, Instagram, or Facebook).
+- **Third-Party Web Presence:** Featured as a listing on `visitkanditheemu.com` and OTA platforms (Booking.com, Agoda, Trip.com, Bluepillow).
+- **Current Digital Customer Journey:**
+  `Instagram / Facebook / Google Maps / Visit Kanditheemu` → `View photos & basic info` → `Book via Booking.com (for rooms) OR call phone number (9395777 / 9416831) for direct inquiries, holiday packages, & excursions`.
+- **Friction Points:** Prospective guests cannot see room categories, exact rates, excursion pricing, or transfer instructions in one place, and conflicting phone/email/location details across platforms may reduce trust or cause booking confusion.
+
+---
+
+## 8. Visual Identity and Asset Inventory
+
+- **Logo:** Circular white-background seal reading `KANDITHEEMU INN · 2024 · SH. KANDITHEEMU · MALDIVES` surrounding a burgundy/maroon geometric lattice emblem.
+- **Visual Characteristics:** Real photographs show warm lighting, wooden exterior walls/gates, wooden-floored living area, twin/double beds with wooden headboards and folded grey towels, coffee service, and natural island greenery/mangroves. Promotional social graphics frequently use `AI content` reels and Canva-style flyers.
+- **Publicly Accessible Asset Categories:**
+  - *Exterior & Courtyard:* Google Maps `By owner` photos, Facebook cover inset.
+  - *Rooms & Living Area:* Google Maps `Rooms` & `0:08` video, Facebook cover inset, Instagram posts.
+  - *Food & Beverage:* Coffee cup/coffee maker photos (IG/FB Nov 24, 2026).
+  - *Island & Surroundings:* Drone reel of wooden mangrove boardwalk (IG Feb 27, 2025), beach & mangrove visitor photos (Google Maps).
+- **Asset Gaps & Licensing:** No verified high-resolution photography of bathrooms, dining/buffet spreads, or staff; several social posts use AI-generated visuals. Publicly visible social/Maps photos should not be reused commercially without explicit permission from the owner (`Crow Investment`).
+
+---
+
+## 9. Business Operations and Customer Journey
+
+- **Booking Channels:** Direct phone inquiries (`9395777` / `9416831`), email (`kanditheemuinn@gmail.com` / `Crowinvestment777@gmail.com`), and online via Booking.com / Trip.com / Agoda.
+- **Hours:** Facebook lists `Always open` (24/7 availability expected for guest check-ins).
+- **Policies:** Pets are not permitted (per Booking.com). Local island customs apply (modest dress outside bikini beach; no alcohol).
+- **Payment & Cancellation:** Exact accepted payment methods (cash MVR/USD, bank transfer, card), deposit requirements, and direct cancellation policies are **not publicly published** outside of individual OTA rate rules.
+
+---
+
+## 10. Competitor Analysis (Kanditheemu Island)
+
+Kanditheemu's accommodation market is small and interconnected, with the four primary properties all featured together on `visitkanditheemu.com`:
+
+| Property | Capacity / Type | Key Features & Amenities | Pricing & Ratings | Positioning vs. Kanditheemu Inn |
+| :--- | :--- | :--- | :--- | :--- |
+| **Kanditheemu Inn** *(Subject)* | 4 rooms / 8 beds; Guesthouse / B&B | AC Double/Twin rooms, living room, free Wi-Fi, free coffee/tea, breakfast, laundry, English/Japanese staff, watersports/excursions | ~MVR 755–831 (~USD 49–54 base; USD 55–65+ OTAs); **4.9/5 (7 Google reviews)** | Intimate, quiet, high guest-satisfaction value stay with strong hospitality & Japanese/English language advantage. |
+| **Beachwalk Kanditheemu** | 3 rooms / 6 beds (`GH-1142`); Guesthouse | Steps from bikini beach, *Beach View Deluxe* rooms, on-site seafood restaurant, direct snorkeling reef access | ~USD 50–100+ / night; limited sample reviews (5/5 niche rating) | Strongest direct competitor for beachfront/snorkeling proximity; Kanditheemu Inn is ~200m inland/center. |
+| **Gardens Kanditheemu** | Multi-room / 4-bedroom house setup; Boutique Guesthouse | Lush tropical gardens, freshwater pool, full-service spa, meeting spaces, open-air Maldivian & international restaurant | ~USD 59+ / night | More resort-like amenities (pool, spa, open-air restaurant) and whole-house family/group appeal. |
+| **North Edge Inn** | 3-star Guesthouse | *Comfort* & *Family Rooms* (up to 4 guests), 24-hr front desk, free breakfast, hydromassage showers, garden, BBQ/picnic area | ~USD 70+ / night; 4.5–4.8/5 on some aggregators, 6.0/10 on others | Established budget/family alternative with 24-hour front desk and dedicated Family Rooms. |
+
+---
+
+## 11. Brand Messaging and Customer Perception
+
+- **Self-Presentation:** *"Relax your mind and body and soul at the Kanditheemu Inn Guest house & Explore the beauty of Sh. Kanditheemu"* and *"Comfortable and cozy just you."* Emphasizes relaxation, coziness, affordability, and island exploration.
+- **Tone of Voice:** Casual, warm, and welcoming, with simple English captions and occasional emoji use (`☕️`, `📞`). No Dhivehi copy was observed on public Instagram/Facebook posts (aside from a shared community religious event post).
+- **Brand Perception vs. Reality:** Customer reviews strongly validate the business's promises of a quiet, cozy, relaxing stay and friendly hospitality. Furthermore, strengths praised by guests—such as **soundproofed rooms**, **varied daily cuisine**, **Japanese-speaking staff**, and **special pricing on watersports**—are barely mentioned in the guesthouse's own social media.
+
+---
+
+## 12. Market and Local Context (Shaviyani Atoll, Maldives)
+
+- **Destination Profile:** **Kanditheemu** (Shaviyani Atoll) is ~195 km north of Malé. It is culturally famous as the site where the **oldest known Thaana script** was discovered (*Kandisaaru* heritage center).
+- **Unique Attractions:**
+  - **Bolikattafulhi:** One of only two rare **beach break** surf points in the Maldives (uncrowded, intermediate-friendly, year-round with peak surf **May–October**).
+  - **Nature & Landmarks:** *Thela Park* (mangrove forest & wooden boardwalk), *Nikamathi & Bumbaru* (tree canopy decks), *Ameenee Maalam / Maizan* (beachfront swings), *Bodu Fasgandu* (swimming beach), *Rose Park* (BBQ beach park), and *Kudadhoo* (walkable adjacent islet).
+- **Transport & Access:** Reached via domestic flight from Velana International Airport (MLE) to **Funadhoo Airport** (Shaviyani Atoll) or nearby **Kulhudhuffushi Airport**, followed by a speedboat transfer. Direct seaplane charters or slow MTCC public ferries are secondary options.
+- **Local Island Regulations:** As an inhabited local island, alcohol is prohibited and modest dress (shoulders and knees covered) is required outside designated **Bikini Beach** zones.
+- **Maldives Tourism Taxes (2025–2026):** Guesthouses with ≤50 rooms on inhabited islands are subject to **USD 6 per person, per night Green Tax** (children under 2 exempt), **17% T-GST** (effective July 1, 2025), and typically a **10% service charge**.
+
+---
+
+## 13. Key Findings and Insights
+
+1. **Finding:** Guests rate Kanditheemu Inn exceptionally high (4.9/5 on Google Maps) for quietness, soundproofed rooms, food quality, and attentive service.  
+   **Evidence:** 6 five-star and 1 four-star Google reviews; detailed review highlighting *"fully soundproofed"*, *"exquisite"* daily food, and warm welcome.  
+   **Interpretation:** Operational quality and hospitality are already strong, even though the property is relatively new (2024).
+
+2. **Finding:** Major digital inconsistencies exist across platforms.  
+   **Evidence:** Two different phone numbers (`939-5777` vs. `9416831`), two emails (`Crowinvestment777@gmail.com` vs. `kanditheemuinn@gmail.com`), 5 name spellings, Facebook listing "Male", and Agoda mapping to Vaikaradhoo.  
+   **Interpretation:** Prospective guests researching online may encounter conflicting contact details and wrong-island map pins.
+
+3. **Finding:** Valuable differentiators are under-communicated.  
+   **Evidence:** Fluent Japanese-speaking staff, room soundproofing, living room access, and discounted watersports/free snorkeling appear in guest reviews or old cover graphics rather than active social feeds.  
+   **Interpretation:** Centralizing these verified strengths on a dedicated website would differentiate the inn from island peers.
+
+---
+
+## 14. Website-Relevant Business Information
+
+A future web developer or designer should account for the following verified business facts:
+- **Core Identity:** Kanditheemu Inn, operated by Crow Investment (SP), Sh. Kanditheemu, Shaviyani Atoll, Maldives (4 rooms / 8 beds).
+- **Room Offerings:** Twin Bed Room and Double/Queen Bed Room, AC, private bathroom, free Wi-Fi, free coffee/tea, complimentary breakfast, and shared living room/courtyard access.
+- **Services & Excursions:** On-site dining/room service, laundry service, snorkeling, diving, night fishing, dolphin cruises, watersports (jetski, fun tube), and photo shoots.
+- **Verified Visual Assets:** Circular 2024 maroon/burgundy seal logo; real photos of rooms, living room, exterior gate, coffee, and mangroves exist on Google Maps/IG/FB (owner permission required for reuse).
+- **Essential Local Info Needed by Guests:** Exact Kanditheemu island map pin (`6.4412634, 72.9143222`) to counter OTA Vaikaradhoo errors; MLE → Funadhoo/Kulhudhuffushi domestic flight + speedboat transfer guide; Bikini Beach & modest dress guidelines; tax breakdown (17% T-GST, 10% service charge, USD 6/person/night Green Tax).
+- **Details Requiring Owner Confirmation Before Publishing:** Which phone (`939-5777` vs `9416831`) and email (`kanditheemuinn@gmail.com` vs `Crowinvestment777@gmail.com`) are preferred; exact check-in/out times; whether hot tub/spa/gym listed on OTAs actually exist on-site; accepted payment methods and cancellation terms.
+
+---
+
+## 15. Information Gaps and Uncertainties
+
+- **Primary Contact Verification:** Unclear whether `939-5777` (Maps/FB) or `9416831` (IG/Visit Kanditheemu) is the primary booking/WhatsApp line, and which email is actively monitored.
+- **Unverified OTA Amenities:** Hot tub/jacuzzi, spa treatments, fitness equipment, and "bar" appear on third-party OTAs (Booking.com/aggregators) but are absent from primary photos and social posts—may be OTA template artifacts or shared network facilities.
+- **Check-in / Check-out Times:** Conflicting times (`12:00 / 14:00` vs `15:00 / 12:00`).
+- **Exact Excursion & Dining Menus/Rates:** No published price list for meals, transfers, or excursions.
+- **Payment & Cancellation Policies:** Not publicly documented outside OTA booking flows.
+- **Facebook About Tab & Older Posts:** Blocked behind Facebook's login wall during inspection.
+- **TikTok (`kanditheemu.inn`) & Threads (`@kanditheemuinn`):** Content and activity levels not verified.
+
+---
+
+## 16. Sources and References
+
+*(All sources accessed/verified on November 27, 2026)*
+
+1. **Google Maps Listing (`Kandithmeemu inn`):** https://maps.app.goo.gl/Q69UwbLmCHqAg6jz6 — Verified rating (4.9/7 reviews), coordinates (`6.4412634, 72.9143222`), phone (`939-5777`), Booking.com/Bluepillow rates (MVR 755–831), photos, and all 7 reviews.
+2. **Instagram (`@kanditheemuinn`):** https://www.instagram.com/kanditheemuinn — Verified bio, phone (`9416831`), logo seal (`2024`), 38 posts, 404 followers, Nov 2026 Holiday Reel & services, partner tags.
+3. **Facebook (`Kanditheemu Inn`):** https://www.facebook.com/571346869384254 — Verified page category, 266 followers, phone (`9395777`), email (`Crowinvestment777@gmail.com`), cover photo details, TikTok link, and Male/Kanditheemu location discrepancy.
+4. **Visit Kanditheemu (`visitkanditheemu.com`):** Official island tourism portal — Verified Kanditheemu Inn listing (phone `9416831`, email `kanditheemuinn@gmail.com`, Hawks Hotels association), competitor profiles (*Beachwalk*, *Gardens*, *North Edge Inn*), island attractions, and *Bolikattafulhi* surf info.
+5. **Maldives Ministry of Tourism (`tourism.gov.mv`):** Official registry — Verified operator **Crow Investment (SP)** and capacity (**4 rooms / 8 beds**).
+6. **Booking.com / Agoda / Trip.com / Traveloka / Bluepillow:** Verified OTA listings, room types (Double/Twin/Queen), breakfast/Wi-Fi inclusions, 0 OTA reviews, and Agoda Vaikaradhoo mapping discrepancy.
+7. **Maldives Inland Revenue Authority (`mira.gov.mv`) & Maldives Tourism Tax Guides:** Verified 17% T-GST (effective July 1, 2025), USD 6/person/night Green Tax for guesthouses ≤50 rooms, and 10% service charge norms.
