@@ -6,6 +6,7 @@ import {
   FooterMailIcon,
   FooterPhoneIcon,
   FooterPinIcon,
+  KanditheemuEmblem,
 } from './KanditheemuEmblem';
 import {
   FacebookIcon,
@@ -17,159 +18,102 @@ import {
 export function SiteFooter() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
-  const [travelType, setTravelType] = useState('Family / Friends');
-  const [visitedBefore, setVisitedBefore] = useState('No');
-  const [consent, setConsent] = useState(false);
+  const [notes, setNotes] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    if (!name.trim() || !email.trim() || !consent) return;
+    if (!name.trim() || !email.trim()) return;
     setSubmitted(true);
   };
 
   return (
-    <footer className="bg-[#6A695C] text-[#F7F6EF] pt-14 md:pt-20 pb-12">
-      <div className="max-w-[1060px] mx-auto px-6 md:px-10">
-        {/* Top Hairline */}
-        <div className="border-t border-[#F7F6EF]/30 mb-14" />
-
-        {/* Cream Newsletter Card ("JOIN 'THE ISLAND LIST'") */}
-        <div className="bg-[#F7F6EF] text-[#423D2B] px-6 py-10 md:px-14 md:py-14 sharp-edge">
-          <div className="text-center max-w-xl mx-auto">
-            <h2 className="font-display text-[26px] md:text-[40px] font-normal leading-[1.2] uppercase tracking-[0.02em]">
-              JOIN
-              <br />
-              &lsquo;THE ISLAND LIST&rsquo;
-            </h2>
-            <p className="mt-4 font-serif-editorial text-[17px] md:text-[22px] leading-relaxed text-[#423D2B]/90">
-              Sign up for seasonal island offers, December holiday packages, and direct
-              booking perks from Sh. Kanditheemu.
-            </p>
-          </div>
-
-          {submitted ? (
-            <div className="mt-8 p-6 border border-[#423D2B]/25 text-center font-serif-editorial text-xl">
-              Thank you, {name}. Your island inquiry has been noted for{' '}
-              <span className="italic">{email}</span>. For immediate reservations, message
-              us directly on {SITE_INFO.phonePrimary}.
+    <footer className="bg-[#2C4C4E] text-[#F6F3EC] pt-16 md:pt-20 pb-12">
+      <div className="max-w-[1160px] mx-auto px-6 md:px-10">
+        {/* Direct Island Inquiry Card */}
+        <div className="bg-[#F6F3EC] text-[#252320] px-6 py-10 md:px-12 md:py-12 sharp-edge border-t-4 border-[#6E2B2B]">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-5 space-y-3">
+              <div className="flex items-center gap-3">
+                <KanditheemuEmblem className="w-9 h-9 text-[#6E2B2B]" />
+                <span className="font-ui text-xs tracking-[0.16em] uppercase text-[#6E2B2B] font-semibold">
+                  Direct Island Desk
+                </span>
+              </div>
+              <h2 className="font-display text-2xl md:text-3xl tracking-[0.04em] uppercase">
+                Plan Your Stay in Sh. Kanditheemu
+              </h2>
+              <p className="font-serif-editorial text-lg leading-relaxed text-[#252320]/85">
+                Ask about Twin or Double room availability, Funadhoo speedboat
+                transfers, or seasonal excursion packages.
+              </p>
             </div>
-          ) : (
-            <form onSubmit={handleSubmit} className="mt-8 space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <label className="block font-serif-editorial text-sm mb-1.5">
-                    Name *
-                  </label>
-                  <input
-                    type="text"
-                    required
-                    value={name}
-                    onChange={(e) => setName(e.target.value)}
-                    placeholder="Your Name Here"
-                    className="w-full bg-transparent border border-[#423D2B]/50 px-3.5 py-2.5 font-serif-editorial text-base text-[#423D2B] placeholder:text-[#423D2B]/50 focus:outline-none focus:border-[#423D2B] sharp-edge"
-                  />
+
+            <div className="lg:col-span-7">
+              {submitted ? (
+                <div className="p-6 border border-[#2C4C4E]/30 bg-[#E5DFD3] text-center font-serif-editorial text-xl">
+                  Thank you, {name}. We have noted your inquiry for{' '}
+                  <span className="italic">{email}</span>. For immediate confirmation,
+                  message us on WhatsApp at {SITE_INFO.phonePrimary}.
                 </div>
-                <div>
-                  <label className="block font-serif-editorial text-sm mb-1.5">
-                    Email *
-                  </label>
-                  <input
-                    type="email"
-                    required
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    placeholder="e.g., guest@example.com"
-                    className="w-full bg-transparent border border-[#423D2B]/50 px-3.5 py-2.5 font-serif-editorial text-base text-[#423D2B] placeholder:text-[#423D2B]/50 focus:outline-none focus:border-[#423D2B] sharp-edge"
-                  />
-                </div>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
-                <div className="space-y-2">
-                  <p className="font-serif-editorial text-sm">
-                    How do you prefer to travel? *
-                  </p>
-                  {['Family / Friends', 'Solo / Couple', 'Surf & Diving'].map((opt) => (
-                    <label
-                      key={opt}
-                      className="flex items-center gap-2.5 font-serif-editorial text-base cursor-pointer"
-                    >
-                      <input
-                        type="radio"
-                        name="travelType"
-                        checked={travelType === opt}
-                        onChange={() => setTravelType(opt)}
-                        className="accent-[#6A695C]"
-                      />
-                      <span>{opt}</span>
-                    </label>
-                  ))}
-                </div>
-
-                <div className="space-y-4">
-                  <div className="space-y-2">
-                    <p className="font-serif-editorial text-sm">
-                      Have you visited Sh. Kanditheemu before? *
-                    </p>
-                    {['Yes', 'No'].map((opt) => (
-                      <label
-                        key={opt}
-                        className="flex items-center gap-2.5 font-serif-editorial text-base cursor-pointer"
-                      >
-                        <input
-                          type="radio"
-                          name="visitedBefore"
-                          checked={visitedBefore === opt}
-                          onChange={() => setVisitedBefore(opt)}
-                          className="accent-[#6A695C]"
-                        />
-                        <span>{opt}</span>
-                      </label>
-                    ))}
-                  </div>
-
-                  <button
-                    type="submit"
-                    className="w-full md:w-64 bg-[#6A695C] hover:bg-[#56554A] text-[#F7F6EF] font-display text-base font-normal tracking-[0.06em] py-3 px-6 transition-colors sharp-edge cursor-pointer"
-                  >
-                    Sign Up
-                  </button>
-
-                  <label className="flex items-center gap-2.5 font-serif-editorial text-sm font-semibold cursor-pointer">
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <input
-                      type="checkbox"
+                      type="text"
                       required
-                      checked={consent}
-                      onChange={(e) => setConsent(e.target.checked)}
-                      className="accent-[#6A695C]"
+                      value={name}
+                      onChange={(e) => setName(e.target.value)}
+                      placeholder="Your Name *"
+                      className="w-full bg-white border border-[#252320]/30 px-3.5 py-2.5 font-ui text-sm text-[#252320] focus:outline-none focus:border-[#6E2B2B] sharp-edge"
                     />
-                    <span>Yes, send me island updates &amp; seasonal offers! *</span>
-                  </label>
-                </div>
-              </div>
-            </form>
-          )}
+                    <input
+                      type="email"
+                      required
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      placeholder="Email Address *"
+                      className="w-full bg-white border border-[#252320]/30 px-3.5 py-2.5 font-ui text-sm text-[#252320] focus:outline-none focus:border-[#6E2B2B] sharp-edge"
+                    />
+                  </div>
+                  <div className="flex flex-col sm:flex-row gap-4">
+                    <input
+                      type="text"
+                      value={notes}
+                      onChange={(e) => setNotes(e.target.value)}
+                      placeholder="Dates, guests, or transfer question (optional)"
+                      className="flex-1 bg-white border border-[#252320]/30 px-3.5 py-2.5 font-ui text-sm text-[#252320] focus:outline-none focus:border-[#6E2B2B] sharp-edge"
+                    />
+                    <button
+                      type="submit"
+                      className="bg-[#6E2B2B] hover:bg-[#582020] text-[#F6F3EC] font-ui text-xs font-medium tracking-[0.12em] uppercase py-3 px-7 transition-colors sharp-edge cursor-pointer whitespace-nowrap"
+                    >
+                      Send Inquiry
+                    </button>
+                  </div>
+                </form>
+              )}
+            </div>
+          </div>
         </div>
 
-        {/* Contact Info & Primary Action Buttons */}
+        {/* Contact Info, Google Maps Preview & Action Buttons */}
         <div className="mt-16 grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
-          {/* Left: Line-art contact blocks */}
           <div className="md:col-span-7 space-y-6">
             <div className="flex items-start gap-5">
-              <FooterPhoneIcon className="w-9 h-9 text-[#F7F6EF]/85 shrink-0" />
+              <FooterPhoneIcon className="w-8 h-8 text-[#B8864B] shrink-0" />
               <div>
-                <p className="font-display text-lg font-normal text-[#CCB991]">
-                  Call
+                <p className="font-ui text-xs tracking-[0.14em] uppercase text-[#B8864B]">
+                  Call / WhatsApp
                 </p>
-                <p className="mt-0.5 font-serif-editorial italic text-lg">
+                <p className="mt-1 font-serif-editorial italic text-lg">
                   <a
                     href="tel:+9609395777"
                     className="underline underline-offset-4 hover:opacity-80"
                   >
                     {SITE_INFO.phonePrimary}
                   </a>{' '}
-                  <span className="not-italic opacity-70">/</span>{' '}
+                  <span className="not-italic opacity-60">/</span>{' '}
                   <a
                     href="tel:+9609416831"
                     className="underline underline-offset-4 hover:opacity-80"
@@ -181,14 +125,14 @@ export function SiteFooter() {
             </div>
 
             <div className="flex items-start gap-5">
-              <FooterMailIcon className="w-9 h-9 text-[#F7F6EF]/85 shrink-0" />
+              <FooterMailIcon className="w-8 h-8 text-[#B8864B] shrink-0" />
               <div>
-                <p className="font-display text-lg font-normal text-[#CCB991]">
+                <p className="font-ui text-xs tracking-[0.14em] uppercase text-[#B8864B]">
                   Email
                 </p>
                 <a
                   href={`mailto:${SITE_INFO.email}`}
-                  className="mt-0.5 inline-block font-serif-editorial italic text-lg underline underline-offset-4 hover:opacity-80"
+                  className="mt-1 inline-block font-serif-editorial italic text-lg underline underline-offset-4 hover:opacity-80"
                 >
                   {SITE_INFO.email}
                 </a>
@@ -196,28 +140,28 @@ export function SiteFooter() {
             </div>
 
             <div className="flex items-start gap-5">
-              <FooterHouseIcon className="w-9 h-9 text-[#F7F6EF]/85 shrink-0" />
+              <FooterHouseIcon className="w-8 h-8 text-[#B8864B] shrink-0" />
               <div>
-                <p className="font-display text-lg font-normal text-[#CCB991]">
+                <p className="font-ui text-xs tracking-[0.14em] uppercase text-[#B8864B]">
                   Address
                 </p>
-                <p className="mt-0.5 font-serif-editorial text-base leading-snug">
+                <p className="mt-1 font-serif-editorial text-lg leading-snug">
                   {SITE_INFO.address}
                 </p>
               </div>
             </div>
 
             <div className="flex items-start gap-5">
-              <FooterPinIcon className="w-9 h-9 text-[#F7F6EF]/85 shrink-0" />
+              <FooterPinIcon className="w-8 h-8 text-[#B8864B] shrink-0" />
               <div className="w-full max-w-sm space-y-2.5">
-                <p className="font-display text-lg font-normal text-[#CCB991]">
-                  Find us
+                <p className="font-ui text-xs tracking-[0.14em] uppercase text-[#B8864B]">
+                  Find Us
                 </p>
-                <div className="w-full h-[180px] overflow-hidden border border-[#F7F6EF]/25 bg-[#55533E] sharp-edge">
+                <div className="w-full h-[180px] overflow-hidden border border-[#F6F3EC]/25 bg-[#213a3c] sharp-edge">
                   <iframe
                     title="Kanditheemu Inn Google Maps Preview"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.6321274833945!2d72.91174727601638!3d6.441263393550107!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b6c930048113643%3A0xfb75f13761231820!2sKandithmeemu%20inn!5e0!3m2!1sen!2smv!4v1795807185231!5m2!1sen!2smv"
-                    className="w-full h-full border-0 filter sepia-[24%] saturate-[75%] contrast-[96%] brightness-[98%]"
+                    className="w-full h-full border-0 filter sepia-[22%] saturate-[75%] contrast-[96%] brightness-[98%]"
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="strict-origin-when-cross-origin"
@@ -235,27 +179,26 @@ export function SiteFooter() {
             </div>
           </div>
 
-          {/* Right: Sand CTA Buttons + Social Links */}
-          <div className="md:col-span-5 flex flex-col items-start md:items-end gap-5">
+          <div className="md:col-span-5 flex flex-col items-start md:items-end gap-4">
             <Link
               to="/book-online"
-              className="w-full md:w-64 text-center bg-[#CCB991] hover:bg-[#F7F6EF] hover:text-[#423D2B] border border-transparent hover:border-[#423D2B] text-[#F7F6EF] font-display text-base tracking-[0.06em] py-3.5 px-8 transition-colors sharp-edge"
+              className="w-full md:w-64 text-center bg-[#B8864B] hover:bg-[#a6763d] text-[#F6F3EC] font-ui text-xs font-medium tracking-[0.12em] uppercase py-3.5 px-8 transition-colors sharp-edge"
             >
               Book Now
             </Link>
             <Link
               to="/contact-us"
-              className="w-full md:w-64 text-center bg-[#CCB991] hover:bg-[#F7F6EF] hover:text-[#423D2B] border border-transparent hover:border-[#423D2B] text-[#F7F6EF] font-display text-base tracking-[0.06em] py-3.5 px-8 transition-colors sharp-edge"
+              className="w-full md:w-64 text-center border border-[#F6F3EC]/60 hover:bg-[#F6F3EC] hover:text-[#252320] text-[#F6F3EC] font-ui text-xs font-medium tracking-[0.12em] uppercase py-3.5 px-8 transition-colors sharp-edge"
             >
               Contact Us
             </Link>
 
-            <div className="flex items-center gap-4 pt-2">
+            <div className="flex items-center gap-3.5 pt-3">
               <a
                 href={SITE_INFO.instagramUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-full bg-[#F7F6EF] text-[#6A695C] flex items-center justify-center hover:opacity-85 transition-opacity"
+                className="w-9 h-9 rounded-full bg-[#F6F3EC] text-[#2C4C4E] flex items-center justify-center hover:bg-[#B8864B] hover:text-[#F6F3EC] transition-colors"
                 aria-label="Instagram"
               >
                 <InstagramIcon className="w-[18px] h-[18px]" />
@@ -264,7 +207,7 @@ export function SiteFooter() {
                 href={SITE_INFO.facebookUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-full bg-[#F7F6EF] text-[#6A695C] flex items-center justify-center hover:opacity-85 transition-opacity"
+                className="w-9 h-9 rounded-full bg-[#F6F3EC] text-[#2C4C4E] flex items-center justify-center hover:bg-[#B8864B] hover:text-[#F6F3EC] transition-colors"
                 aria-label="Facebook"
               >
                 <FacebookIcon className="w-[18px] h-[18px]" />
@@ -273,13 +216,13 @@ export function SiteFooter() {
                 href="https://wa.me/9609395777"
                 target="_blank"
                 rel="noreferrer"
-                className="w-9 h-9 rounded-full bg-[#F7F6EF] text-[#6A695C] flex items-center justify-center hover:opacity-85 transition-opacity"
+                className="w-9 h-9 rounded-full bg-[#F6F3EC] text-[#2C4C4E] flex items-center justify-center hover:bg-[#B8864B] hover:text-[#F6F3EC] transition-colors"
                 aria-label="WhatsApp"
               >
                 <WhatsAppIcon className="w-[18px] h-[18px]" />
               </a>
               <span
-                className="w-9 h-9 rounded-full bg-[#F7F6EF] text-[#6A695C] flex items-center justify-center"
+                className="w-9 h-9 rounded-full bg-[#F6F3EC] text-[#2C4C4E] flex items-center justify-center"
                 title={`TikTok ${SITE_INFO.tiktokHandle}`}
                 aria-label="TikTok"
               >
@@ -290,32 +233,21 @@ export function SiteFooter() {
         </div>
 
         {/* Hairline Divider */}
-        <div className="border-t border-[#F7F6EF]/35 mt-14 mb-10" />
+        <div className="border-t border-[#F6F3EC]/20 mt-14 mb-10" />
 
         {/* 3-Column Directory */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-10">
-          {FOOTER_COLUMNS.map((col, idx) => (
-            <div key={col.heading} className="relative">
-              <div className="flex items-center justify-between mb-5">
-                <h3 className="font-display text-2xl md:text-[28px] font-normal tracking-[0.04em] uppercase text-[#F7F6EF]">
-                  {col.heading}
-                </h3>
-                {idx < FOOTER_COLUMNS.length - 1 && (
-                  <span className="hidden sm:inline font-serif-editorial text-xl opacity-50">
-                    /
-                  </span>
-                )}
-              </div>
-              <ul className="space-y-2.5">
+          {FOOTER_COLUMNS.map((col) => (
+            <div key={col.heading}>
+              <h3 className="font-display text-lg tracking-[0.12em] uppercase text-[#B8864B] mb-4">
+                {col.heading}
+              </h3>
+              <ul className="space-y-2">
                 {col.links.map((link) => (
                   <li key={link.label}>
                     <Link
                       to={link.to}
-                      className={`font-serif-editorial text-lg text-[#F7F6EF]/90 hover:text-[#F7F6EF] transition-colors ${
-                        col.heading === 'DISCOVER' && link.label === 'Rooms'
-                          ? 'underline underline-offset-4'
-                          : 'hover:underline underline-offset-4'
-                      }`}
+                      className="font-serif-editorial text-lg text-[#F6F3EC]/90 hover:text-[#F6F3EC] hover:underline underline-offset-4 transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -326,9 +258,13 @@ export function SiteFooter() {
           ))}
         </div>
 
-        {/* Bottom Legal Bar (plain sans-serif, matching Outbuildings) */}
-        <div className="border-t border-[#F7F6EF]/35 mt-12 pt-6 font-sans text-[14px] text-[#F7F6EF]/85 space-y-1">
-          <div className="flex flex-wrap gap-x-4 gap-y-1">
+        {/* Bottom Legal Bar */}
+        <div className="border-t border-[#F6F3EC]/20 mt-12 pt-6 font-ui text-xs text-[#F6F3EC]/75 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <p>
+            © {new Date().getFullYear()} {SITE_INFO.name} &middot; Operated by{' '}
+            {SITE_INFO.operator} &middot; Sh. Kanditheemu, Maldives
+          </p>
+          <div className="flex flex-wrap gap-x-5 gap-y-1">
             <Link to="/house-rules" className="hover:underline">
               House Rules &amp; Island Customs
             </Link>
@@ -336,10 +272,6 @@ export function SiteFooter() {
               Transfer &amp; Tax Guide
             </Link>
           </div>
-          <p>
-            © {new Date().getFullYear()} {SITE_INFO.name} &middot; Operated by{' '}
-            {SITE_INFO.operator} &middot; Sh. Kanditheemu, Maldives
-          </p>
         </div>
       </div>
     </footer>

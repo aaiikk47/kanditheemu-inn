@@ -1,40 +1,24 @@
 @import "tailwindcss";
 
-@font-face {
-  font-family: 'TC Volume Sans';
-  src: url('/fonts/tc-volume-1.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'TC Volume';
-  src: url('/fonts/tc-volume-2.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
-  --cream: #f7f6ef;
-  --stone: #cac8be;
-  --sage: #9d9a8d;
-  --olive: #6a695c;
-  --olive-dark: #5e5d51;
-  --espresso: #423d2b;
-  --ochre: #c2944f;
-  --sand: #ccb991;
+  --sand-light: #f6f3ec;
+  --limestone: #e5dfd3;
+  --maroon: #6e2b2b;
+  --lagoon: #2c4c4e;
+  --lagoon-deep: #213a3c;
+  --teak: #b8864b;
+  --ink: #252320;
 
-  --font-display: 'TC Volume Sans', 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: 'TC Volume', 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Tenor Sans', 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: var(--stone);
-    color: var(--espresso);
+    background-color: var(--sand-light);
+    color: var(--ink);
     font-family: var(--font-serif);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -43,8 +27,8 @@
   body {
     margin: 0;
     overflow-x: hidden;
-    background-color: var(--stone);
-    color: var(--espresso);
+    background-color: var(--sand-light);
+    color: var(--ink);
   }
 
   * {
@@ -60,19 +44,11 @@
   font-family: var(--font-serif);
 }
 
-/* Drop cap matching Outbuildings Dorset's "A PLACE TO EXPERIENCE" (42px serif) */
-.editorial-drop-cap::first-letter {
-  float: left;
-  font-family: var(--font-serif);
-  font-size: 42px;
-  line-height: 0.78;
-  padding-right: 0.45rem;
-  padding-top: 0.25rem;
-  font-weight: 400;
-  color: var(--espresso);
+.font-ui {
+  font-family: var(--font-ui);
 }
 
-/* Sharp architectural edges across all cards, buttons, and photos */
+/* Clean architectural framing */
 .sharp-edge {
   border-radius: 0px;
 }
