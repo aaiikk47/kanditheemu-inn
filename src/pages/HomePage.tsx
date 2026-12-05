@@ -60,8 +60,8 @@ export function HomePage() {
 
   return (
     <main className="w-full overflow-x-hidden bg-[#F6F3EC] text-[#252320]">
-      {/* 1. LEFT-ALIGNED EDITORIAL HERO */}
-      <section className="relative w-full h-[78vh] min-h-[540px] md:h-[700px] bg-[#2C4C4E] overflow-hidden">
+      {/* 1. LEFT-ALIGNED EDITORIAL HERO (Fits remaining viewport height across mobile, tablet & desktop) */}
+      <section className="relative w-full h-[calc(100dvh-78px)] md:h-[calc(100dvh-96px)] min-h-[480px] bg-[#2C4C4E] overflow-hidden">
         <AnimatePresence mode="sync">
           <motion.img
             key={HERO_SLIDES[heroIndex].image}
