@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { SiteHeader } from './components/SiteHeader';
 import { SiteFooter } from './components/SiteFooter';
 import { HomePage } from './pages/HomePage';
@@ -10,11 +10,8 @@ import {
   ContactUsPage,
   DiningPage,
   ExperiencesPage,
-  GettingHerePage,
-  GroupBookingsPage,
   HouseRulesPage,
   PackagesPage,
-  ReviewsPage,
   ThingsToDoPage,
 } from './pages/SubPages';
 
@@ -36,18 +33,20 @@ export default function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/our-rooms" element={<RoomsPage />} />
-            <Route path="/rooms/:slug" element={<RoomsPage />} />
             <Route path="/dining" element={<DiningPage />} />
-            <Route path="/experiences" element={<ExperiencesPage />} />
-            <Route path="/group-bookings" element={<GroupBookingsPage />} />
             <Route path="/packages" element={<PackagesPage />} />
-            <Route path="/things-to-do" element={<ThingsToDoPage />} />
-            <Route path="/getting-here" element={<GettingHerePage />} />
+            <Route path="/experiences" element={<ExperiencesPage />} />
             <Route path="/about-us" element={<AboutUsPage />} />
-            <Route path="/reviews" element={<ReviewsPage />} />
+            <Route path="/things-to-do" element={<ThingsToDoPage />} />
             <Route path="/house-rules" element={<HouseRulesPage />} />
-            <Route path="/book-online" element={<BookOnlinePage />} />
             <Route path="/contact-us" element={<ContactUsPage />} />
+            <Route path="/book-online" element={<BookOnlinePage />} />
+
+            {/* Clean redirects from older nested routes */}
+            <Route path="/rooms/:slug" element={<Navigate to="/our-rooms" replace />} />
+            <Route path="/group-bookings" element={<Navigate to="/packages" replace />} />
+            <Route path="/reviews" element={<Navigate to="/about-us" replace />} />
+            <Route path="/getting-here" element={<Navigate to="/things-to-do" replace />} />
             <Route path="*" element={<HomePage />} />
           </Routes>
         </div>

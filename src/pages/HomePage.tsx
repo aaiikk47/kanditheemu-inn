@@ -121,10 +121,10 @@ export function HomePage() {
                 Book Your Stay
               </Link>
               <Link
-                to="/getting-here"
+                to="/things-to-do"
                 className="text-center border border-[#F6F3EC]/70 hover:bg-[#F6F3EC] hover:text-[#252320] text-[#F6F3EC] font-ui text-xs font-medium tracking-[0.14em] uppercase py-3.5 px-8 transition-colors sharp-edge"
               >
-                Getting Here
+                See &amp; Do &middot; Getting Here
               </Link>
             </motion.div>
 
@@ -223,7 +223,7 @@ export function HomePage() {
               {ROOMS.map((room) => (
                 <Link
                   key={room.slug}
-                  to={`/rooms/${room.slug}`}
+                  to="/our-rooms"
                   className="group flex-none w-[82vw] max-w-[340px] snap-center bg-[#F6F3EC] sharp-edge overflow-hidden"
                 >
                   <div className="aspect-[4/3] overflow-hidden">
@@ -287,7 +287,7 @@ export function HomePage() {
             {ROOMS.map((room) => (
               <Link
                 key={room.slug}
-                to={`/rooms/${room.slug}`}
+                to="/our-rooms"
                 className="group grid grid-cols-12 bg-[#F6F3EC] sharp-edge overflow-hidden border border-[#252320]/8"
               >
                 <div className="col-span-6 aspect-[4/3] overflow-hidden">
@@ -426,10 +426,10 @@ export function HomePage() {
               </h2>
             </div>
             <Link
-              to="/reviews"
+              to="/about-us"
               className="font-ui text-xs tracking-[0.14em] uppercase text-[#F6F3EC]/85 border-b border-[#F6F3EC]/40 pb-1 self-start md:self-auto hover:text-[#B8864B]"
             >
-              Read All Reviews &rarr;
+              About Us &amp; Reviews &rarr;
             </Link>
           </div>
 

@@ -268,8 +268,8 @@ export function SiteFooter() {
             <Link to="/house-rules" className="hover:underline">
               House Rules &amp; Island Customs
             </Link>
-            <Link to="/getting-here" className="hover:underline">
-              Transfer &amp; Tax Guide
+            <Link to="/things-to-do" className="hover:underline">
+              See &amp; Do &middot; Getting Here
             </Link>
           </div>
         </div>

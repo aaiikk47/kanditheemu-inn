@@ -76,72 +76,15 @@ export const HERO_SLIDES = [
 ];
 
 export const NAV_GROUPS: NavGroup[] = [
-  {
-    label: 'The Rooms',
-    to: '/our-rooms',
-    children: [
-      { label: 'All Rooms (4 Rooms / 8 Beds)', to: '/our-rooms' },
-      { label: 'Twin Bed Room', to: '/rooms/twin' },
-      { label: 'Double / Queen Room', to: '/rooms/double' },
-      { label: 'The Living Lounge', to: '/rooms/living-lounge' },
-      { label: 'Garden Courtyard', to: '/rooms/courtyard' },
-    ],
-  },
-  {
-    label: 'Food & Drink',
-    children: [
-      { label: 'Island Kitchen & Coffee', to: '/dining' },
-    ],
-  },
-  {
-    label: 'Curated Escapes',
-    children: [
-      { label: 'Holiday Packages', to: '/packages' },
-      { label: 'Group Bookings', to: '/group-bookings' },
-      { label: 'Direct Booking', to: '/book-online' },
-    ],
-  },
-  {
-    label: 'Experience',
-    to: '/experiences',
-    children: [
-      { label: 'All Island Excursions', to: '/experiences' },
-      { label: 'Snorkeling & Reefs', to: '/experiences' },
-      { label: 'Bolikattafulhi Surf', to: '/things-to-do' },
-    ],
-  },
-  {
-    label: 'About Us',
-    children: [
-      { label: 'Our Story', to: '/about-us' },
-      { label: 'Guest Reviews (4.9★)', to: '/reviews' },
-    ],
-  },
-  {
-    label: 'See & Do',
-    children: [
-      { label: 'Things To Do', to: '/things-to-do' },
-      { label: 'Getting Here', to: '/getting-here' },
-    ],
-  },
-  {
-    label: 'House Rules',
-    to: '/house-rules',
-    children: [
-      { label: 'Island Customs & Policies', to: '/house-rules' },
-    ],
-  },
-  {
-    label: 'Contact Us',
-    to: '/contact-us',
-    children: [
-      { label: 'Location & Transfers', to: '/getting-here' },
-    ],
-  },
-  {
-    label: 'Book Stay',
-    to: '/book-online',
-  },
+  { label: 'The Rooms', to: '/our-rooms' },
+  { label: 'Food & Drinks', to: '/dining' },
+  { label: 'Curated Escapes', to: '/packages' },
+  { label: 'Experiences', to: '/experiences' },
+  { label: 'About Us', to: '/about-us' },
+  { label: 'See & Do', to: '/things-to-do' },
+  { label: 'House Rules', to: '/house-rules' },
+  { label: 'Contact Us', to: '/contact-us' },
+  { label: 'Book Stay', to: '/book-online' },
 ];
 
 export const ROOMS: RoomItem[] = [
@@ -340,32 +283,27 @@ export const REVIEWS = [
 
 export const FOOTER_COLUMNS = [
   {
-    heading: 'DISCOVER',
+    heading: 'STAY',
     links: [
-      { label: 'Rooms', to: '/our-rooms' },
-      { label: 'Food & Drink', to: '/dining' },
+      { label: 'The Rooms', to: '/our-rooms' },
+      { label: 'Food & Drinks', to: '/dining' },
+      { label: 'Curated Escapes', to: '/packages' },
+      { label: 'Book Stay', to: '/book-online' },
+    ],
+  },
+  {
+    heading: 'ISLAND',
+    links: [
       { label: 'Experiences', to: '/experiences' },
-      { label: 'Packages', to: '/packages' },
+      { label: 'See & Do', to: '/things-to-do' },
       { label: 'About Us', to: '/about-us' },
     ],
   },
   {
-    heading: 'ESSENTIALS',
+    heading: 'INFO',
     links: [
-      { label: 'Getting Here', to: '/getting-here' },
-      { label: 'Contact', to: '/contact-us' },
-      { label: 'Guest Reviews', to: '/reviews' },
       { label: 'House Rules', to: '/house-rules' },
-      { label: 'Book Online', to: '/book-online' },
-    ],
-  },
-  {
-    heading: 'POPULAR',
-    links: [
-      { label: 'Twin Bed Room', to: '/rooms/twin' },
-      { label: 'Double / Queen Room', to: '/rooms/double' },
-      { label: 'Things to do', to: '/things-to-do' },
-      { label: 'Bolikattafulhi Surf', to: '/things-to-do' },
+      { label: 'Contact Us', to: '/contact-us' },
     ],
   },
 ];

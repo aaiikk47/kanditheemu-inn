@@ -45,19 +45,19 @@ export function SiteHeader() {
           {/* Desktop Left Quick Links */}
           <nav
             aria-label="Quick navigation"
-            className="hidden lg:flex flex-1 items-center gap-7 font-ui text-xs tracking-[0.14em] uppercase text-[#F6F3EC]/90"
+            className="hidden lg:flex flex-1 items-center gap-6 font-ui text-xs tracking-[0.14em] uppercase text-[#F6F3EC]/90"
           >
-            <Link to="/our-rooms" className="hover:text-[#B8864B] transition-colors">
-              Rooms
+            <Link to="/our-rooms" className="hover:text-[#B8864B] transition-colors whitespace-nowrap">
+              The Rooms
             </Link>
-            <Link to="/dining" className="hover:text-[#B8864B] transition-colors">
-              Dining
+            <Link to="/dining" className="hover:text-[#B8864B] transition-colors whitespace-nowrap">
+              Food &amp; Drinks
             </Link>
-            <Link to="/experiences" className="hover:text-[#B8864B] transition-colors">
+            <Link to="/experiences" className="hover:text-[#B8864B] transition-colors whitespace-nowrap">
               Experiences
             </Link>
-            <Link to="/getting-here" className="hover:text-[#B8864B] transition-colors">
-              Getting Here
+            <Link to="/things-to-do" className="hover:text-[#B8864B] transition-colors whitespace-nowrap">
+              See &amp; Do
             </Link>
           </nav>
 

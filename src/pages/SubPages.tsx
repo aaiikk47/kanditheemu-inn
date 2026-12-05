@@ -43,12 +43,13 @@ function SubPageHero({
   );
 }
 
+/* 1. FOOD & DRINKS (/dining) */
 export function DiningPage() {
   return (
     <main className="bg-[#F6F3EC] text-[#252320]">
       <SubPageHero
         eyebrow="Island Kitchen & Coffee"
-        title="Morning Coffee & Daily Dining"
+        title="Food & Drinks"
         subtitle="Complimentary breakfast, free coffee and tea, and varied home-cooked Maldivian & international dishes."
       />
       <section className="max-w-[1160px] mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -87,60 +88,89 @@ export function DiningPage() {
   );
 }
 
-export function ExperiencesPage() {
+/* 2. CURATED ESCAPES (/packages — includes Holiday Packages + Group Bookings) */
+export function PackagesPage() {
+  const [groupSent, setGroupSent] = useState(false);
+
+  const packages = [
+    {
+      title: 'December School Holiday Escape',
+      price: 'Custom Family Rates',
+      image: '/images/hero-bicycle.jpg',
+      desc: 'Twin or Double soundproofed rooms with complimentary daily breakfast, free coffee & tea, and special guest pricing on snorkeling, jetski, and dolphin cruises.',
+    },
+    {
+      title: 'Full-House Family & Friends Retreat',
+      price: '4 Rooms / 8 Beds',
+      image: '/images/room-living.jpg',
+      desc: 'Reserve the entire guesthouse for private use of the living lounge and palm-shaded courtyard, with coordinated Funadhoo airport speedboat transfers.',
+    },
+    {
+      title: 'Bolikattafulhi Surf & Reef Week',
+      price: 'Peak Swell May–Oct',
+      image: '/images/exp-fun.jpg',
+      desc: 'Built for surfers and ocean lovers chasing Kanditheemu’s rare uncrowded beach-break wave alongside guided reef snorkeling.',
+    },
+    {
+      title: 'Quiet Island Reset',
+      price: 'From MVR 755 / night',
+      image: '/images/room-double.jpg',
+      desc: 'Slow mornings with espresso in the courtyard, quiet afternoons in our soundproofed rooms, and evening strolls along Thela Park mangrove boardwalk.',
+    },
+  ];
+
   return (
     <main className="bg-[#F6F3EC] text-[#252320]">
       <SubPageHero
-        eyebrow="Shaviyani Atoll"
-        title="Island Excursions & Watersports"
-        subtitle="Snorkeling trips, sunset dolphin cruises, night fishing, diving, and special guest rates on watersports."
+        eyebrow="Packages & Group Stays"
+        title="Curated Escapes"
+        subtitle="Seasonal stays, full-house family bookings (up to 8 guests), and Shaviyani Atoll excursion packages."
       />
-      <section className="max-w-[1260px] mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-8">
-        {EXCURSIONS.map((item) => (
+
+      <section className="py-16 px-6 max-w-[1260px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+        {packages.map((pkg) => (
           <Reveal
-            key={item.id}
-            className="group grid grid-cols-1 sm:grid-cols-2 bg-[#E5DFD3] sharp-edge overflow-hidden"
+            key={pkg.title}
+            className="bg-[#E5DFD3] sharp-edge overflow-hidden flex flex-col"
           >
-            <div className="aspect-square sm:aspect-auto overflow-hidden">
+            <div className="aspect-[4/3] overflow-hidden">
               <img
-                src={item.image}
-                alt={item.title}
-                className="w-full h-full object-cover photo-zoom"
+                src={pkg.image}
+                alt={pkg.title}
+                className="w-full h-full object-cover"
               />
             </div>
-            <div className="p-7 flex flex-col justify-center">
-              <p className="font-ui text-[11px] tracking-[0.14em] uppercase text-[#6E2B2B] font-semibold">
-                {item.tag}
-              </p>
-              <h2 className="mt-2 font-display text-2xl">{item.title}</h2>
-              <p className="mt-2 font-serif-editorial text-lg text-[#252320]/85">
-                {item.subtitle}. Arranged directly through reception.
-              </p>
-              <Link
-                to="/book-online"
-                className="mt-5 self-start bg-[#2C4C4E] text-[#F6F3EC] font-ui text-xs tracking-[0.12em] uppercase px-5 py-2.5 sharp-edge"
-              >
-                Book Excursion
-              </Link>
+            <div className="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <p className="font-ui text-xs tracking-[0.14em] uppercase text-[#6E2B2B] font-semibold">
+                  {pkg.price}
+                </p>
+                <h2 className="mt-2 font-display text-2xl">{pkg.title}</h2>
+                <p className="mt-3 font-serif-editorial text-lg leading-relaxed">
+                  {pkg.desc}
+                </p>
+              </div>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <Link
+                  to="/book-online"
+                  className="bg-[#6E2B2B] text-[#F6F3EC] font-ui text-xs tracking-[0.12em] uppercase px-6 py-2.5 sharp-edge"
+                >
+                  Book Package
+                </Link>
+                <Link
+                  to="/contact-us"
+                  className="border border-[#252320] text-[#252320] font-ui text-xs tracking-[0.12em] uppercase px-6 py-2.5 sharp-edge"
+                >
+                  Inquire
+                </Link>
+              </div>
             </div>
           </Reveal>
         ))}
       </section>
-    </main>
-  );
-}
 
-export function GroupBookingsPage() {
-  const [sent, setSent] = useState(false);
-
-  return (
-    <main className="bg-[#F6F3EC] text-[#252320]">
-      <SubPageHero
-        eyebrow="Full-House & Group Stays"
-        title="Group Bookings (Up to 8 Guests)"
-        subtitle="Reserve 2+ rooms or the entire 4-room guesthouse for family reunions and surf trips."
-      />
-      <section className="max-w-[900px] mx-auto px-6 py-16 space-y-10">
+      {/* Group Bookings Section merged into Curated Escapes */}
+      <section className="max-w-[960px] mx-auto px-6 pb-20 space-y-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-[#E5DFD3] p-8 sharp-edge">
           <div className="aspect-[4/3] overflow-hidden sharp-edge">
             <img
@@ -150,18 +180,21 @@ export function GroupBookingsPage() {
             />
           </div>
           <div className="space-y-4 font-serif-editorial text-lg leading-relaxed">
-            <h2 className="font-display text-2xl">Private Lounge &amp; Courtyard</h2>
+            <p className="font-ui text-xs tracking-[0.16em] uppercase text-[#6E2B2B] font-semibold">
+              Up to 8 Guests &bull; 4 Rooms
+            </p>
+            <h2 className="font-display text-2xl">Group &amp; Full-House Bookings</h2>
             <p>
-              Booking all 4 soundproofed rooms (8 beds) gives your family or friend
-              group private enjoyment of our indoor-outdoor living lounge, palm
-              courtyard, and coordinated Funadhoo speedboat transfers.
+              Booking 2+ rooms or the entire guesthouse gives your family or surf group
+              private enjoyment of the living lounge, palm courtyard, and coordinated
+              Funadhoo speedboat transfers.
             </p>
           </div>
         </div>
 
         <div className="bg-[#E5DFD3] p-8 md:p-12 sharp-edge">
           <h2 className="font-display text-2xl text-center">Group Inquiry Form</h2>
-          {sent ? (
+          {groupSent ? (
             <p className="mt-6 text-center font-serif-editorial text-xl">
               Thank you! Our team will respond with a tailored group quote. You can also
               WhatsApp us on {SITE_INFO.phonePrimary}.
@@ -170,7 +203,7 @@ export function GroupBookingsPage() {
             <form
               onSubmit={(e: FormEvent) => {
                 e.preventDefault();
-                setSent(true);
+                setGroupSent(true);
               }}
               className="mt-8 space-y-5"
             >
@@ -220,78 +253,42 @@ export function GroupBookingsPage() {
   );
 }
 
-export function PackagesPage() {
-  const packages = [
-    {
-      title: 'December School Holiday Escape',
-      price: 'Custom Family Rates',
-      image: '/images/hero-bicycle.jpg',
-      desc: 'Twin or Double soundproofed rooms with complimentary daily breakfast, free coffee & tea, and special guest pricing on snorkeling, jetski, and dolphin cruises.',
-    },
-    {
-      title: 'Full-House Family & Friends Retreat',
-      price: '4 Rooms / 8 Beds',
-      image: '/images/room-living.jpg',
-      desc: 'Reserve the entire guesthouse for private use of the living lounge and palm-shaded courtyard, with coordinated Funadhoo airport speedboat transfers.',
-    },
-    {
-      title: 'Bolikattafulhi Surf & Reef Week',
-      price: 'Peak Swell May–Oct',
-      image: '/images/exp-fun.jpg',
-      desc: 'Built for surfers and ocean lovers chasing Kanditheemu’s rare uncrowded beach-break wave alongside guided reef snorkeling.',
-    },
-    {
-      title: 'Quiet Island Reset',
-      price: 'From MVR 755 / night',
-      image: '/images/room-double.jpg',
-      desc: 'Slow mornings with espresso in the courtyard, quiet afternoons in our soundproofed rooms, and evening strolls along Thela Park mangrove boardwalk.',
-    },
-  ];
-
+/* 3. EXPERIENCES (/experiences) */
+export function ExperiencesPage() {
   return (
     <main className="bg-[#F6F3EC] text-[#252320]">
       <SubPageHero
-        eyebrow="Seasonal Stays"
-        title="Island Packages"
-        subtitle="Curated stays pairing quiet accommodation, daily breakfast, and Shaviyani Atoll excursions."
+        eyebrow="Shaviyani Atoll"
+        title="Experiences"
+        subtitle="Snorkeling trips, sunset dolphin cruises, night fishing, diving, and special guest rates on watersports."
       />
-      <section className="py-16 px-6 max-w-[1260px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
-        {packages.map((pkg) => (
+      <section className="max-w-[1260px] mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-8">
+        {EXCURSIONS.map((item) => (
           <Reveal
-            key={pkg.title}
-            className="bg-[#E5DFD3] sharp-edge overflow-hidden flex flex-col"
+            key={item.id}
+            className="group grid grid-cols-1 sm:grid-cols-2 bg-[#E5DFD3] sharp-edge overflow-hidden"
           >
-            <div className="aspect-[4/3] overflow-hidden">
+            <div className="aspect-square sm:aspect-auto overflow-hidden">
               <img
-                src={pkg.image}
-                alt={pkg.title}
-                className="w-full h-full object-cover"
+                src={item.image}
+                alt={item.title}
+                className="w-full h-full object-cover photo-zoom"
               />
             </div>
-            <div className="p-8 flex-1 flex flex-col justify-between">
-              <div>
-                <p className="font-ui text-xs tracking-[0.14em] uppercase text-[#6E2B2B] font-semibold">
-                  {pkg.price}
-                </p>
-                <h2 className="mt-2 font-display text-2xl">{pkg.title}</h2>
-                <p className="mt-3 font-serif-editorial text-lg leading-relaxed">
-                  {pkg.desc}
-                </p>
-              </div>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link
-                  to="/book-online"
-                  className="bg-[#6E2B2B] text-[#F6F3EC] font-ui text-xs tracking-[0.12em] uppercase px-6 py-2.5 sharp-edge"
-                >
-                  Book Package
-                </Link>
-                <Link
-                  to="/contact-us"
-                  className="border border-[#252320] text-[#252320] font-ui text-xs tracking-[0.12em] uppercase px-6 py-2.5 sharp-edge"
-                >
-                  Inquire
-                </Link>
-              </div>
+            <div className="p-7 flex flex-col justify-center">
+              <p className="font-ui text-[11px] tracking-[0.14em] uppercase text-[#6E2B2B] font-semibold">
+                {item.tag}
+              </p>
+              <h2 className="mt-2 font-display text-2xl">{item.title}</h2>
+              <p className="mt-2 font-serif-editorial text-lg text-[#252320]/85">
+                {item.subtitle}. Arranged directly through reception.
+              </p>
+              <Link
+                to="/book-online"
+                className="mt-5 self-start bg-[#2C4C4E] text-[#F6F3EC] font-ui text-xs tracking-[0.12em] uppercase px-5 py-2.5 sharp-edge"
+              >
+                Book Excursion
+              </Link>
             </div>
           </Reveal>
         ))}
@@ -300,6 +297,85 @@ export function PackagesPage() {
   );
 }
 
+/* 4. ABOUT US (/about-us — includes Our Story + 4.9★ Guest Reviews) */
+export function AboutUsPage() {
+  return (
+    <main className="bg-[#F6F3EC] text-[#252320]">
+      <section className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+        <div className="lg:col-span-5 p-8 md:p-16 flex flex-col items-center justify-center text-center bg-[#E5DFD3]">
+          <h1 className="font-display text-3xl md:text-5xl font-normal text-[#6E2B2B]">
+            Welcome to Kanditheemu Inn
+          </h1>
+          <p className="mt-5 font-serif-editorial text-xl leading-relaxed max-w-md">
+            Registered with the Maldives Ministry of Tourism under{' '}
+            <strong>{SITE_INFO.operator}</strong> and established in{' '}
+            {SITE_INFO.established}, Kanditheemu Inn is a quiet 4-room sanctuary in
+            northern Maldives.
+          </p>
+        </div>
+        <div className="lg:col-span-7 h-[380px] lg:h-[620px] overflow-hidden">
+          <img
+            src="/images/exterior-night.jpg"
+            alt="Kanditheemu Inn exterior at dusk"
+            className="w-full h-full object-cover"
+          />
+        </div>
+      </section>
+
+      <section className="w-full h-[320px] md:h-[460px] overflow-hidden">
+        <img
+          src="/images/hero-exterior.jpg"
+          alt="Kanditheemu Inn walled courtyard"
+          className="w-full h-full object-cover"
+        />
+      </section>
+
+      <section className="py-16 md:py-20 px-6 max-w-3xl mx-auto text-center space-y-5">
+        <h2 className="font-display text-3xl md:text-4xl">Our Story &amp; Hospitality</h2>
+        <p className="font-serif-editorial text-xl leading-relaxed">
+          Built around genuine local-island warmth, our guesthouse pairs acoustic
+          soundproofing and timber interiors with personal hosting in both English and
+          Japanese. From a refreshing welcome drink to discounted island watersports and
+          home-cooked daily meals, every stay is personal.
+        </p>
+      </section>
+
+      {/* Guest Reviews merged into About Us */}
+      <section className="bg-[#2C4C4E] text-[#F6F3EC] py-16 md:py-20 px-6">
+        <div className="max-w-[1060px] mx-auto">
+          <div className="text-center max-w-2xl mx-auto">
+            <p className="font-ui text-xs tracking-[0.18em] uppercase text-[#B8864B]">
+              Google Maps &middot; 4.9 / 5.0 Rating
+            </p>
+            <h2 className="mt-3 font-display text-3xl md:text-4xl font-normal">
+              Guest Reviews
+            </h2>
+          </div>
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+            {REVIEWS.map((rev) => (
+              <Reveal
+                key={rev.author}
+                className="bg-[#F6F3EC] text-[#252320] p-8 sharp-edge"
+              >
+                <p className="font-ui text-xs tracking-[0.12em] uppercase text-[#6E2B2B] font-semibold">
+                  {'★'.repeat(rev.rating)} &bull; {rev.tripType}
+                </p>
+                <blockquote className="mt-4 font-serif-editorial italic text-xl leading-relaxed">
+                  &ldquo;{rev.quote}&rdquo;
+                </blockquote>
+                <p className="mt-5 font-ui text-xs tracking-[0.1em] uppercase text-[#252320]/70">
+                  &mdash; {rev.author} ({rev.date})
+                </p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+/* 5. SEE & DO (/things-to-do — includes Island Attractions + Getting Here & Map) */
 export function ThingsToDoPage() {
   const spots = [
     {
@@ -338,8 +414,8 @@ export function ThingsToDoPage() {
     <main className="bg-[#F6F3EC] text-[#252320]">
       <SubPageHero
         eyebrow="Explore Sh. Kanditheemu"
-        title="Things To Do on the Island"
-        subtitle="Rare beach-break surf, mangrove boardwalks, ancient Thaana heritage, and turquoise beaches."
+        title="See & Do"
+        subtitle="Rare beach-break surf, mangrove boardwalks, ancient Thaana heritage, turquoise beaches, and how to get here."
       />
       <section className="max-w-[1260px] mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-8">
         {spots.map((spot) => (
@@ -371,23 +447,20 @@ export function ThingsToDoPage() {
           </Reveal>
         ))}
       </section>
-    </main>
-  );
-}
 
-export function GettingHerePage() {
-  return (
-    <main className="bg-[#F6F3EC] text-[#252320]">
-      <SubPageHero
-        eyebrow="Location & Transfers"
-        title="Getting to Sh. Kanditheemu"
-        subtitle="Located in Shaviyani Atoll, ~195 km north of Malé. Here is how to reach us smoothly."
-      />
-      <section className="max-w-[1060px] mx-auto px-6 py-16">
+      {/* Getting Here & Location Map merged into See & Do */}
+      <section className="max-w-[1060px] mx-auto px-6 pb-20">
         <div className="bg-[#E5DFD3] p-8 md:p-14 sharp-edge space-y-10">
+          <div className="text-center max-w-xl mx-auto">
+            <p className="font-ui text-xs tracking-[0.16em] uppercase text-[#6E2B2B] font-semibold">
+              Transfers &amp; Arrival
+            </p>
+            <h2 className="mt-2 font-display text-3xl">Getting to Sh. Kanditheemu</h2>
+          </div>
+
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start border-b border-[#252320]/15 pb-8">
             <div className="md:col-span-4">
-              <h2 className="font-display text-2xl">Domestic Flight</h2>
+              <h3 className="font-display text-2xl">Domestic Flight</h3>
             </div>
             <div className="md:col-span-8 font-serif-editorial text-xl leading-relaxed">
               Fly from Malé (MLE) to <strong>Funadhoo Airport</strong> (Shaviyani Atoll)
@@ -398,7 +471,7 @@ export function GettingHerePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start border-b border-[#252320]/15 pb-8">
             <div className="md:col-span-4">
-              <h2 className="font-display text-2xl">Speedboat Transfer</h2>
+              <h3 className="font-display text-2xl">Speedboat Transfer</h3>
             </div>
             <div className="md:col-span-8 font-serif-editorial text-xl leading-relaxed">
               From the regional airport, a scenic speedboat transfer brings you directly
@@ -409,7 +482,7 @@ export function GettingHerePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
             <div className="md:col-span-4">
-              <h2 className="font-display text-2xl">Island Location</h2>
+              <h3 className="font-display text-2xl">Island Location</h3>
             </div>
             <div className="md:col-span-8 font-serif-editorial text-xl leading-relaxed space-y-4">
               <p>
@@ -434,92 +507,7 @@ export function GettingHerePage() {
   );
 }
 
-export function AboutUsPage() {
-  return (
-    <main className="bg-[#F6F3EC] text-[#252320]">
-      <section className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-        <div className="lg:col-span-5 p-8 md:p-16 flex flex-col items-center justify-center text-center bg-[#E5DFD3]">
-          <h1 className="font-display text-3xl md:text-5xl font-normal text-[#6E2B2B]">
-            Welcome to Kanditheemu Inn
-          </h1>
-          <p className="mt-5 font-serif-editorial text-xl leading-relaxed max-w-md">
-            Registered with the Maldives Ministry of Tourism under{' '}
-            <strong>{SITE_INFO.operator}</strong> and established in{' '}
-            {SITE_INFO.established}, Kanditheemu Inn is a quiet 4-room sanctuary in
-            northern Maldives.
-          </p>
-          <Link
-            to="/reviews"
-            className="mt-6 inline-block font-ui text-xs tracking-[0.14em] uppercase text-[#2C4C4E] underline underline-offset-4"
-          >
-            Read our 4.9★ Guest Reviews &rarr;
-          </Link>
-        </div>
-        <div className="lg:col-span-7 h-[380px] lg:h-[620px] overflow-hidden">
-          <img
-            src="/images/exterior-night.jpg"
-            alt="Kanditheemu Inn exterior at dusk"
-            className="w-full h-full object-cover"
-          />
-        </div>
-      </section>
-
-      <section className="w-full h-[320px] md:h-[480px] overflow-hidden">
-        <img
-          src="/images/hero-exterior.jpg"
-          alt="Kanditheemu Inn walled courtyard"
-          className="w-full h-full object-cover"
-        />
-      </section>
-
-      <section className="py-16 md:py-24 px-6 max-w-3xl mx-auto text-center space-y-5">
-        <h2 className="font-display text-3xl md:text-4xl">Our Story &amp; Hospitality</h2>
-        <p className="font-serif-editorial text-xl leading-relaxed">
-          Built around genuine local-island warmth, our guesthouse pairs acoustic
-          soundproofing and timber interiors with personal hosting in both English and
-          Japanese. From a refreshing welcome drink to discounted island watersports and
-          home-cooked daily meals, every stay is personal.
-        </p>
-      </section>
-    </main>
-  );
-}
-
-export function ReviewsPage() {
-  return (
-    <main className="bg-[#2C4C4E] text-[#F6F3EC] py-16 md:py-24 px-6">
-      <div className="max-w-[1060px] mx-auto">
-        <div className="text-center max-w-2xl mx-auto">
-          <p className="font-ui text-xs tracking-[0.18em] uppercase text-[#B8864B]">
-            Google Maps &middot; 4.9 / 5.0 Rating
-          </p>
-          <h1 className="mt-3 font-display text-4xl md:text-5xl font-normal">
-            Guest Reviews
-          </h1>
-        </div>
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
-          {REVIEWS.map((rev) => (
-            <Reveal
-              key={rev.author}
-              className="bg-[#F6F3EC] text-[#252320] p-8 sharp-edge"
-            >
-              <p className="font-ui text-xs tracking-[0.12em] uppercase text-[#6E2B2B] font-semibold">
-                {'★'.repeat(rev.rating)} &bull; {rev.tripType}
-              </p>
-              <blockquote className="mt-4 font-serif-editorial italic text-xl leading-relaxed">
-                &ldquo;{rev.quote}&rdquo;
-              </blockquote>
-              <p className="mt-5 font-ui text-xs tracking-[0.1em] uppercase text-[#252320]/70">
-                &mdash; {rev.author} ({rev.date})
-              </p>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-    </main>
-  );
-}
-
+/* 6. HOUSE RULES (/house-rules) */
 export function HouseRulesPage() {
   return (
     <main className="bg-[#F6F3EC] text-[#252320] py-16 md:py-24 px-6">
@@ -548,6 +536,7 @@ export function HouseRulesPage() {
   );
 }
 
+/* 7. BOOK STAY (/book-online) */
 export function BookOnlinePage() {
   const [sent, setSent] = useState(false);
 
@@ -558,7 +547,7 @@ export function BookOnlinePage() {
           <p className="font-ui text-xs tracking-[0.18em] uppercase text-[#6E2B2B] font-semibold">
             Direct Reservations
           </p>
-          <h1 className="mt-2 font-display text-3xl md:text-5xl">Book Your Stay</h1>
+          <h1 className="mt-2 font-display text-3xl md:text-5xl">Book Stay</h1>
           <p className="mt-3 font-serif-editorial text-xl">
             Twin Bed Room from MVR 755 &middot; Double / Queen Room from MVR 831 &middot;
             Breakfast &amp; Wi-Fi Included
@@ -667,6 +656,7 @@ export function BookOnlinePage() {
   );
 }
 
+/* 8. CONTACT US (/contact-us) */
 export function ContactUsPage() {
   const [sent, setSent] = useState(false);
 
