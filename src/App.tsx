@@ -10,16 +10,22 @@ import {
   ContactUsPage,
   DiningPage,
   ExperiencesPage,
-  HouseRulesPage,
   PackagesPage,
   ThingsToDoPage,
 } from './pages/SubPages';
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   useEffect(() => {
+    if (hash) {
+      const target = document.getElementById(hash.slice(1));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+    }
     window.scrollTo(0, 0);
-  }, [pathname]);
+  }, [pathname, hash]);
   return null;
 }
 
@@ -38,11 +44,11 @@ export default function App() {
             <Route path="/experiences" element={<ExperiencesPage />} />
             <Route path="/about-us" element={<AboutUsPage />} />
             <Route path="/things-to-do" element={<ThingsToDoPage />} />
-            <Route path="/house-rules" element={<HouseRulesPage />} />
             <Route path="/contact-us" element={<ContactUsPage />} />
             <Route path="/book-online" element={<BookOnlinePage />} />
 
             {/* Clean redirects from older nested routes */}
+            <Route path="/house-rules" element={<Navigate to="/our-rooms#house-rules" replace />} />
             <Route path="/rooms/:slug" element={<Navigate to="/our-rooms" replace />} />
             <Route path="/group-bookings" element={<Navigate to="/packages" replace />} />
             <Route path="/reviews" element={<Navigate to="/about-us" replace />} />

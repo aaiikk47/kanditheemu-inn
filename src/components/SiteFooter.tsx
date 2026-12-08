@@ -265,7 +265,7 @@ export function SiteFooter() {
             {SITE_INFO.operator} &middot; Sh. Kanditheemu, Maldives
           </p>
           <div className="flex flex-wrap gap-x-5 gap-y-1">
-            <Link to="/house-rules" className="hover:underline">
+            <Link to="/our-rooms#house-rules" className="hover:underline">
               House Rules &amp; Island Customs
             </Link>
             <Link to="/things-to-do" className="hover:underline">

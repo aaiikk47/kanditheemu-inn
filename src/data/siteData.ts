@@ -82,7 +82,6 @@ export const NAV_GROUPS: NavGroup[] = [
   { label: 'Experiences', to: '/experiences' },
   { label: 'About Us', to: '/about-us' },
   { label: 'See & Do', to: '/things-to-do' },
-  { label: 'House Rules', to: '/house-rules' },
   { label: 'Contact Us', to: '/contact-us' },
   { label: 'Book Stay', to: '/book-online' },
 ];
@@ -302,7 +301,7 @@ export const FOOTER_COLUMNS = [
   {
     heading: 'INFO',
     links: [
-      { label: 'House Rules', to: '/house-rules' },
+      { label: 'House Rules', to: '/our-rooms#house-rules' },
       { label: 'Contact Us', to: '/contact-us' },
     ],
   },

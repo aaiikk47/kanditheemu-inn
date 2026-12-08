@@ -60,14 +60,14 @@ export function HomePage() {
 
   return (
     <main className="w-full overflow-x-hidden bg-[#F6F3EC] text-[#252320]">
-      {/* 1. LEFT-ALIGNED EDITORIAL HERO (Fits remaining viewport height across mobile, tablet & desktop) */}
+      {/* 1. CLEAN EDITORIAL HERO (Generous negative space, no left gradient, full viewport fit) */}
       <section className="relative w-full h-[calc(100dvh-78px)] md:h-[calc(100dvh-96px)] min-h-[480px] bg-[#2C4C4E] overflow-hidden">
         <AnimatePresence mode="sync">
           <motion.img
             key={HERO_SLIDES[heroIndex].image}
             src={HERO_SLIDES[heroIndex].image}
             alt={HERO_SLIDES[heroIndex].alt}
-            initial={{ opacity: 0, scale: 1.03 }}
+            initial={{ opacity: 0, scale: 1.02 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 1.1, ease: [0.37, 0, 0.63, 1] }}
@@ -75,62 +75,79 @@ export function HomePage() {
           />
         </AnimatePresence>
 
-        {/* Deep Atoll Lagoon Gradient Scrim */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1a2f30]/85 via-[#1a2f30]/55 to-black/25" />
+        {/* Subtle bottom-only vignette for legibility (no left-side gradient) */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent pointer-events-none" />
 
-        <div className="relative z-10 h-full max-w-[1380px] mx-auto px-6 md:px-12 flex flex-col justify-end pb-12 md:pb-16 text-[#F6F3EC]">
-          <div className="max-w-2xl">
-            <motion.p
+        <div className="relative z-10 h-full max-w-[1380px] mx-auto px-6 md:px-14 flex flex-col justify-end pb-10 md:pb-14 text-[#F6F3EC]">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
+            {/* Left: Minimalist Title & 1-Line Subtitle */}
+            <div className="max-w-xl">
+              <motion.p
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6 }}
+                className="font-ui text-[11px] tracking-[0.22em] uppercase text-[#F6F3EC]/85"
+              >
+                Sh. Kanditheemu &middot; Maldives
+              </motion.p>
+
+              <motion.h1
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, delay: 0.06, ease: [0.22, 1, 0.36, 1] }}
+                className="mt-2.5 font-display text-3xl sm:text-4xl md:text-[46px] font-normal leading-[1.15] tracking-[0.02em]"
+              >
+                Quiet Island Hospitality.
+              </motion.h1>
+
+              <motion.p
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+                className="mt-3 font-serif-editorial text-lg sm:text-xl md:text-[22px] leading-snug text-[#F6F3EC]/90"
+              >
+                Four soundproofed rooms in Northern Maldives, with complimentary breakfast.
+              </motion.p>
+            </div>
+
+            {/* Right: Clean CTA Pair & Minimal Slide Indicators */}
+            <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="font-ui text-xs tracking-[0.2em] uppercase text-[#B8864B]"
+              transition={{ duration: 0.7, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
+              className="flex flex-col items-start md:items-end gap-5"
             >
-              Sh. Kanditheemu &middot; Shaviyani Atoll &middot; Maldives
-            </motion.p>
+              <div className="flex flex-wrap items-center gap-3.5">
+                <Link
+                  to="/book-online"
+                  className="bg-[#B8864B] hover:bg-[#a6763d] text-[#F6F3EC] font-ui text-xs font-medium tracking-[0.14em] uppercase py-3.5 px-7 transition-colors sharp-edge"
+                >
+                  Book Your Stay
+                </Link>
+                <Link
+                  to="/our-rooms"
+                  className="border border-[#F6F3EC]/75 hover:bg-[#F6F3EC] hover:text-[#252320] text-[#F6F3EC] font-ui text-xs font-medium tracking-[0.14em] uppercase py-3.5 px-7 transition-colors sharp-edge"
+                >
+                  Explore Rooms
+                </Link>
+              </div>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.06, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-3 font-display text-3xl sm:text-4xl md:text-[48px] font-normal leading-[1.18] tracking-[0.02em]"
-            >
-              Quiet Island Hospitality in Northern Maldives.
-            </motion.h1>
-
-            <motion.p
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-4 font-serif-editorial text-xl md:text-2xl leading-relaxed text-[#F6F3EC]/92"
-            >
-              Four soundproofed rooms, complimentary daily breakfast, and warm hosting in
-              English and Japanese—just 200 metres from Kanditheemu&rsquo;s centre.
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-              className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-4"
-            >
-              <Link
-                to="/book-online"
-                className="text-center bg-[#B8864B] hover:bg-[#a6763d] text-[#F6F3EC] font-ui text-xs font-medium tracking-[0.14em] uppercase py-3.5 px-8 transition-colors sharp-edge"
-              >
-                Book Your Stay
-              </Link>
-              <Link
-                to="/things-to-do"
-                className="text-center border border-[#F6F3EC]/70 hover:bg-[#F6F3EC] hover:text-[#252320] text-[#F6F3EC] font-ui text-xs font-medium tracking-[0.14em] uppercase py-3.5 px-8 transition-colors sharp-edge"
-              >
-                See &amp; Do &middot; Getting Here
-              </Link>
+              <div className="flex items-center gap-2" aria-label="Hero slides">
+                {HERO_SLIDES.map((slide, idx) => (
+                  <button
+                    key={slide.image}
+                    type="button"
+                    onClick={() => setHeroIndex(idx)}
+                    aria-label={`View slide ${idx + 1}`}
+                    className={`h-[2px] transition-all duration-300 cursor-pointer ${
+                      idx === heroIndex
+                        ? 'w-8 bg-[#F6F3EC]'
+                        : 'w-4 bg-[#F6F3EC]/40 hover:bg-[#F6F3EC]/70'
+                    }`}
+                  />
+                ))}
+              </div>
             </motion.div>
-
-            <p className="mt-7 font-ui text-xs tracking-[0.12em] uppercase text-[#F6F3EC]/80">
-              4.9 ★ Google Rating &bull; 4 Rooms / 8 Beds &bull; Free Breakfast &amp; Wi-Fi
-            </p>
           </div>
         </div>
       </section>

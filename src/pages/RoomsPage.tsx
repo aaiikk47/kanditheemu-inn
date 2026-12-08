@@ -81,17 +81,42 @@ export function RoomsPage() {
           </Reveal>
         ))}
 
-        {/* Tax & Island Note */}
-        <div className="bg-[#E5DFD3] p-6 md:p-8 sharp-edge font-serif-editorial text-lg">
-          <p className="font-ui text-xs tracking-[0.14em] uppercase text-[#6E2B2B] font-semibold mb-2">
-            Rates &amp; Taxes Note
-          </p>
-          <p>
-            All room rates include complimentary daily breakfast and Wi-Fi. Stays are
-            subject to Maldives tourism taxes (17% T-GST, 10% service charge, and USD 6
-            per person, per night Green Tax where applicable).
-          </p>
-        </div>
+        {/* House Rules & Island Customs (Combined final section on The Rooms page) */}
+        <section id="house-rules" className="pt-8 space-y-6">
+          <div className="text-center max-w-2xl mx-auto">
+            <p className="font-ui text-xs tracking-[0.18em] uppercase text-[#6E2B2B] font-semibold">
+              Essential Information
+            </p>
+            <h2 className="mt-2 font-display text-3xl md:text-4xl">
+              House Rules &amp; Island Customs
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-[#E5DFD3] p-8 sharp-edge space-y-3 font-serif-editorial text-lg leading-relaxed">
+              <h3 className="font-display text-2xl">Local Island Etiquette</h3>
+              <p>
+                &bull; Modest dress (shoulders and knees covered) is requested in
+                village streets; swimwear is welcomed at Kanditheemu&rsquo;s designated
+                beach zone.
+              </p>
+              <p>&bull; As an inhabited local island, alcohol is prohibited.</p>
+              <p>&bull; Pets are not permitted on the property.</p>
+            </div>
+
+            <div className="bg-[#E5DFD3] p-8 sharp-edge space-y-3 font-serif-editorial text-lg leading-relaxed">
+              <h3 className="font-display text-2xl">Rates &amp; Maldives Tourism Taxes</h3>
+              <p>
+                &bull; All room rates include complimentary daily breakfast and free
+                Wi-Fi.
+              </p>
+              <p>
+                &bull; Stays are subject to 17% T-GST, 10% service charge, and USD 6 per
+                person, per night Green Tax (children under 2 exempt) where applicable.
+              </p>
+            </div>
+          </div>
+        </section>
       </section>
 
       {/* Gallery Modal */}
