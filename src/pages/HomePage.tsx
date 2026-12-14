@@ -59,20 +59,28 @@ export function HomePage() {
   };
 
   return (
-    <main className="w-full overflow-x-hidden bg-[#F6F3EC] text-[#252320]">
-      {/* 1. CLEAN EDITORIAL HERO (Generous negative space, no left gradient, full viewport fit) */}
-      <section className="relative w-full h-[calc(100dvh-78px)] md:h-[calc(100dvh-96px)] min-h-[480px] bg-[#2C4C4E] overflow-hidden">
-        <AnimatePresence mode="sync">
-          <motion.img
+    <main className="w-full overflow-x-clip bg-[#F6F3EC] text-[#252320]">
+      {/* 1. CLEAN EDITORIAL HERO (Generous negative space, no left gradient, full svh viewport fit) */}
+      <section className="relative w-full h-[calc(100svh-78px)] md:h-[calc(100svh-96px)] min-h-[480px] bg-[#2C4C4E] overflow-hidden">
+        <AnimatePresence initial={false} mode="sync">
+          <motion.picture
             key={HERO_SLIDES[heroIndex].image}
-            src={HERO_SLIDES[heroIndex].image}
-            alt={HERO_SLIDES[heroIndex].alt}
-            initial={{ opacity: 0, scale: 1.02 }}
-            animate={{ opacity: 1, scale: 1 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 1.1, ease: [0.37, 0, 0.63, 1] }}
-            className="absolute inset-0 w-full h-full object-cover"
-          />
+            transition={{ duration: 1.0, ease: [0.37, 0, 0.63, 1] }}
+            className="absolute inset-0 w-full h-full block"
+          >
+            <source
+              media="(max-width: 767px)"
+              srcSet={HERO_SLIDES[heroIndex].mobileImage}
+            />
+            <img
+              src={HERO_SLIDES[heroIndex].image}
+              alt={HERO_SLIDES[heroIndex].alt}
+              className="w-full h-full object-cover object-center"
+            />
+          </motion.picture>
         </AnimatePresence>
 
         {/* Subtle bottom-only vignette for legibility (no left-side gradient) */}
@@ -205,7 +213,7 @@ export function HomePage() {
             <img
               src="/images/place-to-be.jpg"
               alt="Palm-shaded sand courtyard walkway at Kanditheemu Inn"
-              className="fixed inset-0 w-full h-full object-cover lg:static lg:w-full lg:h-full pointer-events-none"
+              className="fixed top-0 left-0 w-full h-[100lvh] object-cover lg:static lg:w-full lg:h-full pointer-events-none"
             />
           </div>
         </div>
