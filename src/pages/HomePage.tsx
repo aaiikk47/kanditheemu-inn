@@ -63,24 +63,16 @@ export function HomePage() {
       {/* 1. CLEAN EDITORIAL HERO (Generous negative space, no left gradient, full svh viewport fit) */}
       <section className="relative w-full h-[calc(100svh-78px)] md:h-[calc(100svh-96px)] min-h-[480px] bg-[#2C4C4E] overflow-hidden">
         <AnimatePresence initial={false} mode="sync">
-          <motion.picture
+          <motion.img
             key={HERO_SLIDES[heroIndex].image}
+            src={HERO_SLIDES[heroIndex].image}
+            alt={HERO_SLIDES[heroIndex].alt}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 1.0, ease: [0.37, 0, 0.63, 1] }}
-            className="absolute inset-0 w-full h-full block"
-          >
-            <source
-              media="(max-width: 767px)"
-              srcSet={HERO_SLIDES[heroIndex].mobileImage}
-            />
-            <img
-              src={HERO_SLIDES[heroIndex].image}
-              alt={HERO_SLIDES[heroIndex].alt}
-              className="w-full h-full object-cover object-center"
-            />
-          </motion.picture>
+            className="absolute inset-0 w-full h-full object-cover object-center"
+          />
         </AnimatePresence>
 
         {/* Subtle bottom-only vignette for legibility (no left-side gradient) */}

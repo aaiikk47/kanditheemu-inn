@@ -59,22 +59,18 @@ export const SITE_INFO = {
 export const HERO_SLIDES = [
   {
     image: '/images/hero-exterior.jpg',
-    mobileImage: '/images/place-to-be.jpg',
     alt: 'Kanditheemu Inn gated courtyard exterior under tropical palms',
   },
   {
     image: '/images/hero-twin-room.jpg',
-    mobileImage: '/images/room-double.jpg',
-    alt: 'Soundproofed room with handcrafted wooden accents at Kanditheemu Inn',
+    alt: 'Soundproofed Twin Bed Room with handcrafted wooden headboard',
   },
   {
     image: '/images/hero-beach-sign.jpg',
-    mobileImage: '/images/exp-island-1.jpg',
     alt: 'Kanditheemu island beach at golden morning light',
   },
   {
     image: '/images/hero-room.jpg',
-    mobileImage: '/images/room-courtyard.jpg',
     alt: 'Courtyard seating and room interior at Kanditheemu Inn',
   },
 ];
